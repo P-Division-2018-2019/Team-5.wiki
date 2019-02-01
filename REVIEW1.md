@@ -30,12 +30,12 @@
 
 ## working principles and construction;
 ### The machine will be composed of engine, transmission system, working device , electrical part , cab and hood . Among them , the mechanical and hydraulic torque converter,coupling assembly ,planetary gear type power shift transmission,central transmission , steering clutch and steering brake , final drive and walking system.
-### The power output mechanisms drives the working pump in hydraulic system variable speed pump ,variable torque system and sprocket wheel represents the final transmission . The crawlwr board includes the track assembly and the platformframe .A system of walking with the assembly of suspension device . 
+### The power output mechanisms drives the working pump in hydraulic system variable speed pump ,variable torque system and sprocket wheel represents the final transmission . The crawlwr board includes the track assembly and the platform frame .A system of walking with the assembly of suspension device . 
 
 ### construction includes 
-
+The machine will consisting of tractor that is fitted with a dozer blade.Often,bulldozers are large and extrmely powerful tracked vehicles. The tracks give them amazing ground mobility and hold through very rough terrain.Wide tracks on the other hand,help to distribute the weight  The blade of the bulldozer is the heavy piece of metal plate that is installed on the front .The blade pushes things around.
+Normally,the blade comes in 3 varieties
  
-
 
 
 
@@ -83,4 +83,13 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi3pK
 ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fjooinn.com%2Fimages%2Fexcavator-1.jpg&imgrefurl=https%3A%2F%2Fjooinn.com%2Fexcavator-4.html&docid=6fy7GXjHAxEoMM&tbnid=0q0GGUZ9Jmm1oM%3A&vet=10ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0..i&w=1344&h=1500&bih=657&biw=1366&q=excavator%20pictures&ved=0ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0&iact=mrc&uact=8)
  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1po0nS7SeXhRc_8sFUcI1ZaOQZqyHFHhdhcAjnRbDBnVu2RR)
 
+# Citations referred for excavation bot
+## Book:
+### Editor:G.H Watson,R.L Tucker and J.K Waltor
+### Page no: 245 to 252
+### Publishers:1993 ELsevier science publishers 
+### Title:Autonomous Machinery division
+## Web page
 
+##summary
+Research of 3 components of a excavation robot,the manipulation system,the locomotion systems and the task planning system.For the manipulation system,autonomous control system with parallel lik manipulator has been developed.For the locmotion system an experimental vehicle with a hierarchically controlled hybrid legged /crawler system has been developed for task planning,a method using contact data and a cutting model of asoil has been proposed and simulation has been carried out.
