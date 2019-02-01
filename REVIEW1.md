@@ -8,12 +8,17 @@
 ## Solutions for the problems 
 ###  picks, shovel sand, wheel barrows, ploughs, back hoe, dragline ,suction excavator,long reach/long run, power shovels crawlers . 
 
+## DIY's
+https://youtu.be/8CRMUKwrhUQ
+https://youtu.be/AhKcufVh9cA
+https://youtu.be/USt2KE5f24
+
 ## List of components required by our project are;
 ###  boom
 ### engine /hydraulic pump
 ### counter weight
 ### track frame 
-### shoe/base 
+### shoe/base                                          
 ### cab
 ### bucket
 ### arm
@@ -37,6 +42,9 @@
 
  ### Construction includes 
 ### The machine will consisting of tractor that is fitted with a dozer blade.Often,bulldozers are large and extrmely powerful tracked vehicles. The tracks give them amazing ground mobility and hold through very rough terrain.Wide tracks on the other hand,help to distribute the weight  The blade of the bulldozer is the heavy piece of metal plate that is installed on the front .The blade pushes things around.
+
+ ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fjooinn.com%2Fimages%2Fexcavator-1.jpg&imgrefurl=https%3A%2F%2Fjooinn.com%2Fexcavator-4.html&docid=6fy7GXjHAxEoMM&tbnid=0q0GGUZ9Jmm1oM%3A&vet=10ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0..i&w=1344&h=1500&bih=657&biw=1366&q=excavator%20pictures&ved=0ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0&iact=mrc&uact=8)
+ ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1po0nS7SeXhRc_8sFUcI1ZaOQZqyHFHhdhcAjnRbDBnVu2RR)
 
  ## Interaction aspects
  ### Technology that uses radio waves to provide network connectivity. A Wi-Fi connection is established using a wireless adapter to create hotspots areas in the vicinity of a wireless router that are connected to network and allows users to access internet services which restricts the use of the term Wi-Fi certified to products that successfully complete 
@@ -62,12 +70,7 @@
   |12| cabs| swing motor| provide seat for one to control machine|
 
 
--------------------------------------------------------------------
-https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi3pK3Mh5rgAhXSWisKHc-FC_cQjRx6BAgBEAU&url=https%3A%2F%2Fwww.amazon.com%2FLittle-Excavator-Anna-Dewdney%2Fdp%2F1101999209&psig=AOvVaw3FhjwFDXOD56iD9pxdad3n&ust=1549094131223549
-
-
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fjooinn.com%2Fimages%2Fexcavator-1.jpg&imgrefurl=https%3A%2F%2Fjooinn.com%2Fexcavator-4.html&docid=6fy7GXjHAxEoMM&tbnid=0q0GGUZ9Jmm1oM%3A&vet=10ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0..i&w=1344&h=1500&bih=657&biw=1366&q=excavator%20pictures&ved=0ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0&iact=mrc&uact=8)
- ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1po0nS7SeXhRc_8sFUcI1ZaOQZqyHFHhdhcAjnRbDBnVu2RR)
+----------------------------------------------------------------
 
 # Citations referred for excavation bot
 ## Book:
