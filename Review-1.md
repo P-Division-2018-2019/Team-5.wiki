@@ -35,3 +35,27 @@
 12. It should dig atleast 2cm/min.
 13. yes.
 14. It should dig atmost 15cm. 
+
+
+
+
+Obtain the information through basic surveyand customer interactionj and arrive at requirements.
+
+   Observation and from Lit.survey                                  Requirements
+-------------------------------------------------------------------------------------------------
+1. Based on machine weight                                  The bots weight should not exceed 1.5kg
+2. Prevention of fracture of bot                            1/2 inch cushion must be provided.
+3. Sufficient energy is required for performing function    Battery life should be 2hrs
+4. It should move in all types of terrain                   1cm spike sshould be provided
+
+Identify client's objectives
+Step 1:Prepare the list of design objectuives
+Sl.no       Objectives
+----------------------------------------------------------------------------------
+1.           Portable
+2.           affordable
+3.           Rate of digging
+4.           Battery life
+5.           User friendly 
+
+
