@@ -30,7 +30,7 @@
 7.  The lenght of the spike should be less than 1cm.
 8.  Antenna.
 9.  It should move in rough and hard terrain.
-10. It should produce ligt after the work done.
+10. It should produce light after the work done.
 11. It should have a battery life of 2hrs.
 12. It should dig atleast 2cm/min.
 13. yes.
@@ -79,3 +79,37 @@ Battery Life        1             1               1                1            
 5. User friendly
  
 
+---------------------------------------------------------------------------------------------------------------------
+Problem definition 1.1
+### Design an excavation bot for the purpos of digging,which is portable,safer than other machines,affordable,user friendly with higher rate of digging and longer battery life.
+-----------------------------------------------------------------------------------------------------------------------
+
+Establish Constraints
+1. Cost should not exceed 3000/-
+2. Weight should not exceed 1.5Kg.
+3. It should lift a weight of 500g.
+4. Spikes should not exceed 1cm length.
+5. It should dig a depth of atlmost 15cm.
+
+-------------------------------------------------------------------------------------------------------------------
+Problem definition 1.2 
+### Design an excavation bot for the purpose ogf digging.
+### It should be portable,safer than other machines,affordable,user friendly with higher rate of digging and longer batery 
+    life.Cost of construction of bot should not exceed 3000/-.Total weight should not exceed 1.5Kg and lift a weight of 500g.Spikes should not exceed 1cm length.It should dig a depth of atmost 15cm.
+-------------------------------------------------------------------------------------------------------------------------
+
+Establish Functions
+
+1. Notify the users after use.
+2. To be controlled by remote.
+3. Fend itself.
+4. It should dig.
+5. Spikes allow them to move in any terrain.
+---------------------------------------------------------------------------------------------------------------
+Problem definition 1.3
+
+Desig an excavation bot for the purpose of digging,which is portable,user friendly with higher rate of digging and longer life of battery.Cost of construction should not exceed 30000/-.Total weight should not exceed 1.5Kg and lift a weight of 500g. spikes should not exceed 1cm in length.It should dig a depth of atmost 15cm.It should contain only 4 wheels.The machine should br accessed by wi-fi or antenna and notify users after workinfg .It must have a battery life around 2hrs.It should stand by itself.
+----------------------------------------------------------------------------------------------------------------------
+
+
+  
