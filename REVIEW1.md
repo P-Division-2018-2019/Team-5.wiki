@@ -2,12 +2,13 @@
  ## Introduction about Excavation bot
  ###  Excavation is the process of removing earth materials from ground. On small sides are in confined spaces,excavation may be carried out by manual means using tools such as picks,shovel sand wheel barrows. Excavation bot can  be as narrow as backhoe bucket or as wide as an open pit mine.All excavations are man made and have unsupported walls of earth or rock as its borders.
 ### An excavator is a useful machine that is utilized in construction, industries and other applications.It consists of an undercarriage that has wheels or tracks for the provision of mobility.Active research is being conducted to improve excavator characteristics,namely more ground clearance less noise and improvement in ride.The older excavator had an extended counter weight that was suspended at the machine rear. It provided additional lifting capability and the force for digging. The modern excavators have been designed such that the counter weight remains inside the track during swinging.  By searching information about existing products through internet,you-tube videos,journals patents,online sites we will be gaining knowledge related to our project.
-## solutions for the problems 
-###  picks, shovel sand, wheel barrows, ploughs, back hoe, dragline ,suction excavator,long reach/long run, power shovels , crawlers . 
 
 ![](https://images-na.ssl-images-amazon.com/images/I/915VpyFSO4L.jpg)
 
-## list of components required by our project are;
+## Solutions for the problems 
+###  picks, shovel sand, wheel barrows, ploughs, back hoe, dragline ,suction excavator,long reach/long run, power shovels crawlers . 
+
+## List of components required by our project are;
 ###  boom
 ### engine /hydraulic pump
 ### counter weight
@@ -30,29 +31,14 @@
 ### Resistors
 ### Adapters
 
-## working principles and construction;
+## Working principles and construction;
 ### The machine will be composed of engine, transmission system, working device , electrical part , cab and hood . Among them , the mechanical and hydraulic torque converter,coupling assembly ,planetary gear type power shift transmission,central transmission , steering clutch and steering brake , final drive and walking system.
 ### The power output mechanisms drives the working pump in hydraulic system variable speed pump ,variable torque system and sprocket wheel represents the final transmission . The crawlwr board includes the track assembly and the platform frame .A system of walking with the assembly of suspension device . 
 
- ### construction includes 
+ ### Construction includes 
 ### The machine will consisting of tractor that is fitted with a dozer blade.Often,bulldozers are large and extrmely powerful tracked vehicles. The tracks give them amazing ground mobility and hold through very rough terrain.Wide tracks on the other hand,help to distribute the weight  The blade of the bulldozer is the heavy piece of metal plate that is installed on the front .The blade pushes things around.
-### Normally,the blade comes in 3 varieties
-###  
-
-
-
-
-
-
-
-
-
-
-
-
 
  ## Interaction aspects
-
  ### Technology that uses radio waves to provide network connectivity. A Wi-Fi connection is established using a wireless adapter to create hotspots areas in the vicinity of a wireless router that are connected to network and allows users to access internet services which restricts the use of the term Wi-Fi certified to products that successfully complete 
 ### intenperability certification testing.
 ### 1. wireless laptop ccan be moved from one place to another place.
