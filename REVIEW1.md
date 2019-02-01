@@ -49,4 +49,38 @@
 
 
 
+## Interaction aspects
+
+### Technology that uses radio waves to provide network connectivity. A Wi-Fi connection is established using a wireless adapter to create hotspots areas in the vicinity of a wireless router that are connected to network and allows users to access internet services which restricts the use of the term Wi-Fi certified to products that successfully complete 
+intenperability certification testing.
+1. wireless laptop ccan be moved from one place to another place.
+2. Wi-Fi network communication devices without wire can reduce the cost of wires .
+3. Wi-Fi setup and configuration is easy than cabling process.
+4. It is completely safe and it will not interfere with any network.
+
+### |Sl.no| mechanical components used| electrical components used |mechanism/working principle identified|links|
+### |-----|---------------------------|----------------------------|--------------------------------------|-----|
+###  |1|bucket|charging valves|x|cv|
+###  |2| tooth|vane pump|
+###  |3| sprocket|solenoid|
+###  |4|idler|magnetic starter|
+###  |5| oil tank strainer|excavator monitor|
+###  |6|planet gear|relay|
+###  |7| pilot lever|pressure sensor|###  |8| break rod pins| engine|
+###  |9| rails| tensioner|
+###  |10|swing gear| hydraulic pumps|
+###  |11| swing bearing| ignition lock|
+###  |12|filters| propel motor|
+###  |13| cabs| swing motor|
+
+
+-------------------------------------------------------------------
+https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi3pK3Mh5rgAhXSWisKHc-FC_cQjRx6BAgBEAU&url=https%3A%2F%2Fwww.amazon.com%2FLittle-Excavator-Anna-Dewdney%2Fdp%2F1101999209&psig=AOvVaw3FhjwFDXOD56iD9pxdad3n&ust=1549094131223549
+
+![](https://images-na.ssl-images-amazon.com/images/I/915VpyFSO4L.jpg)
+
+
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fjooinn.com%2Fimages%2Fexcavator-1.jpg&imgrefurl=https%3A%2F%2Fjooinn.com%2Fexcavator-4.html&docid=6fy7GXjHAxEoMM&tbnid=0q0GGUZ9Jmm1oM%3A&vet=10ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0..i&w=1344&h=1500&bih=657&biw=1366&q=excavator%20pictures&ved=0ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0&iact=mrc&uact=8)
+ ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1po0nS7SeXhRc_8sFUcI1ZaOQZqyHFHhdhcAjnRbDBnVu2RR)
+
 
