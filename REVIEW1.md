@@ -32,10 +32,10 @@
 ### The machine will be composed of engine, transmission system, working device , electrical part , cab and hood . Among them , the mechanical and hydraulic torque converter,coupling assembly ,planetary gear type power shift transmission,central transmission , steering clutch and steering brake , final drive and walking system.
 ### The power output mechanisms drives the working pump in hydraulic system variable speed pump ,variable torque system and sprocket wheel represents the final transmission . The crawlwr board includes the track assembly and the platform frame .A system of walking with the assembly of suspension device . 
 
-### construction includes 
-The machine will consisting of tractor that is fitted with a dozer blade.Often,bulldozers are large and extrmely powerful tracked vehicles. The tracks give them amazing ground mobility and hold through very rough terrain.Wide tracks on the other hand,help to distribute the weight  The blade of the bulldozer is the heavy piece of metal plate that is installed on the front .The blade pushes things around.
-Normally,the blade comes in 3 varieties
- 
+ ### construction includes 
+### The machine will consisting of tractor that is fitted with a dozer blade.Often,bulldozers are large and extrmely powerful tracked vehicles. The tracks give them amazing ground mobility and hold through very rough terrain.Wide tracks on the other hand,help to distribute the weight  The blade of the bulldozer is the heavy piece of metal plate that is installed on the front .The blade pushes things around.
+### Normally,the blade comes in 3 varieties
+###  
 
 
 
@@ -49,29 +49,29 @@ Normally,the blade comes in 3 varieties
 
 
 
-## Interaction aspects
+ ## Interaction aspects
 
-### Technology that uses radio waves to provide network connectivity. A Wi-Fi connection is established using a wireless adapter to create hotspots areas in the vicinity of a wireless router that are connected to network and allows users to access internet services which restricts the use of the term Wi-Fi certified to products that successfully complete 
-intenperability certification testing.
-1. wireless laptop ccan be moved from one place to another place.
-2. Wi-Fi network communication devices without wire can reduce the cost of wires .
-3. Wi-Fi setup and configuration is easy than cabling process.
-4. It is completely safe and it will not interfere with any network.
+ ### Technology that uses radio waves to provide network connectivity. A Wi-Fi connection is established using a wireless adapter to create hotspots areas in the vicinity of a wireless router that are connected to network and allows users to access internet services which restricts the use of the term Wi-Fi certified to products that successfully complete 
+### intenperability certification testing.
+### 1. wireless laptop ccan be moved from one place to another place.
+### 2. Wi-Fi network communication devices without wire can reduce the cost of wires .
+### 3. Wi-Fi setup and configuration is easy than cabling process.
+### 4. It is completely safe and it will not interfere with any network.
 
  |Sl.no| mechanical components used| electrical components used |mechanism/working principle identified|links|
  |-----|---------------------------|----------------------------|--------------------------------------|-----|
-  |1|bucket|charging valves|||
-  |2| tooth|vane pump|
-  |3| sprocket|solenoid|
-  |4|idler|magnetic starter|
-  |5| oil tank strainer|excavator monitor|
-  |6|planet gear|relay|
-  |7| pilot lever|pressure sensor|  |8| break rod pins| engine|
-  |9| rails| tensioner|
-  |10|swing gear| hydraulic pumps|
-  |11| swing bearing| ignition lock|
-  |12|filters| propel motor|
-  |13| cabs| swing motor|
+  |1|bucket|charging valves|  used for surface mining or digging      ||
+  |2| tooth|vane pump| it helps in digging|
+  |3| sprocket|solenoid|It is  profiled wheel with teeth , cocks or mesh with a chain, track or other perforated indendted material|
+  |4|idler|magnetic starter|it serves for transmit rotation rom one shaft to another|
+  |5| oil tank strainer|excavator monitor| it is used to store oil |
+  |6|planet gear|relay|it rotates around itself relative to the sun gear|
+  |7| pilot lever|pressure sensor| 
+  |8| break rod pins| engine|
+  |9|swing gear| hydraulic pumps| designed for direct flange attachment of a variable or fix displacement motor|
+  |10| swing bearing| ignition lock|reduces friction|
+  |11|filters| propel motor| the liquid water and liquid oil  droplets in the compressed air are separated| 
+  |12| cabs| swing motor| provide seat for one to control machine|
 
 
 -------------------------------------------------------------------
@@ -91,5 +91,5 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi3pK
 ### Title:Autonomous Machinery division
 ## Web page
 
-##summary
-Research of 3 components of a excavation robot,the manipulation system,the locomotion systems and the task planning system.For the manipulation system,autonomous control system with parallel lik manipulator has been developed.For the locmotion system an experimental vehicle with a hierarchically controlled hybrid legged /crawler system has been developed for task planning,a method using contact data and a cutting model of asoil has been proposed and simulation has been carried out.
+## summary
+### Research of 3 components of a excavation robot,the manipulation system,the locomotion systems and the task planning system.For the manipulation system,autonomous control system with parallel lik manipulator has been developed.For the locmotion system an experimental vehicle with a hierarchically controlled hybrid legged /crawler system has been developed for task planning,a method using contact data and a cutting model of asoil has been proposed and simulation has been carried out.
