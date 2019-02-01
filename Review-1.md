@@ -58,4 +58,24 @@ Sl.no       Objectives
 4.           Battery life
 5.           User friendly 
 
+Prioritize the identified designed objectives
+ 
+Priority among various objectives is set through a technique called Pair-wise chart(PCC)
+
+Objectives        Portable   Affordable   Rate of Digging    User freindly   Battery Life   Score
+------------------------------------------------------------------------------------------------------
+ Portable          ***            1               0                1                 0           2
+Affordable          0             ***             0                1                 0           1 
+Rate of Digging     1             1              ***               1                 0           3
+User friendly       1             0               0               ***                0           1 
+Battery Life        1             1               1                1               ***           4
+
+
+##Rank the objectives in order of decreasing value of importance and the list is
+1. Battery Life 
+2. Rate of Digging
+3. Portable
+4. Affordable
+5. User friendly
+ 
 
