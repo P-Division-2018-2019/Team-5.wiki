@@ -58,20 +58,20 @@ intenperability certification testing.
 3. Wi-Fi setup and configuration is easy than cabling process.
 4. It is completely safe and it will not interfere with any network.
 
-### |Sl.no| mechanical components used| electrical components used |mechanism/working principle identified|links|
-### |-----|---------------------------|----------------------------|--------------------------------------|-----|
-###  |1|bucket|charging valves|x|cv|
-###  |2| tooth|vane pump|
-###  |3| sprocket|solenoid|
-###  |4|idler|magnetic starter|
-###  |5| oil tank strainer|excavator monitor|
-###  |6|planet gear|relay|
-###  |7| pilot lever|pressure sensor|###  |8| break rod pins| engine|
-###  |9| rails| tensioner|
-###  |10|swing gear| hydraulic pumps|
-###  |11| swing bearing| ignition lock|
-###  |12|filters| propel motor|
-###  |13| cabs| swing motor|
+ |Sl.no| mechanical components used| electrical components used |mechanism/working principle identified|links|
+ |-----|---------------------------|----------------------------|--------------------------------------|-----|
+  |1|bucket|charging valves|||
+  |2| tooth|vane pump|
+  |3| sprocket|solenoid|
+  |4|idler|magnetic starter|
+  |5| oil tank strainer|excavator monitor|
+  |6|planet gear|relay|
+  |7| pilot lever|pressure sensor|  |8| break rod pins| engine|
+  |9| rails| tensioner|
+  |10|swing gear| hydraulic pumps|
+  |11| swing bearing| ignition lock|
+  |12|filters| propel motor|
+  |13| cabs| swing motor|
 
 
 -------------------------------------------------------------------
