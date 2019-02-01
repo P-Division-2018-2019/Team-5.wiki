@@ -40,7 +40,7 @@ https://youtu.be/USt2KE5f24
 
 ## Working principles and construction;
 ### The machine will be composed of engine, transmission system, working device , electrical part , cab and hood . Among them , the mechanical and hydraulic torque converter,coupling assembly ,planetary gear type power shift transmission,central transmission , steering clutch and steering brake , final drive and walking system.
-### The power output mechanisms drives the working pump in hydraulic system variable speed pump ,variable torque system and sprocket wheel represents the final transmission . The crawlwr board includes the track assembly and the platform frame .A system of walking with the assembly of suspension device . 
+### The power output mechanisms drives the working pump in hydraulic system variable speed pump ,variable torque system and sprocket wheel represents the final transmission . The crawler board includes the track assembly and the platform frame .A system of walking with the assembly of suspension device . 
 
  ### Construction includes 
 ### The machine will consisting of tractor that is fitted with a dozer blade.Often,bulldozers are large and extrmely powerful tracked vehicles. The tracks give them amazing ground mobility and hold through very rough terrain.Wide tracks on the other hand,help to distribute the weight  The blade of the bulldozer is the heavy piece of metal plate that is installed on the front .The blade pushes things around.
@@ -48,13 +48,15 @@ https://youtu.be/USt2KE5f24
  ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fjooinn.com%2Fimages%2Fexcavator-1.jpg&imgrefurl=https%3A%2F%2Fjooinn.com%2Fexcavator-4.html&docid=6fy7GXjHAxEoMM&tbnid=0q0GGUZ9Jmm1oM%3A&vet=10ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0..i&w=1344&h=1500&bih=657&biw=1366&q=excavator%20pictures&ved=0ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0&iact=mrc&uact=8)
  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1po0nS7SeXhRc_8sFUcI1ZaOQZqyHFHhdhcAjnRbDBnVu2RR)
 
- ## Interaction aspects
+ # Interaction aspects
  ### Technology that uses radio waves to provide network connectivity. A Wi-Fi connection is established using a wireless adapter to create hotspots areas in the vicinity of a wireless router that are connected to network and allows users to access internet services which restricts the use of the term Wi-Fi certified to products that successfully complete 
 ### intenperability certification testing.
-### 1. wireless laptop ccan be moved from one place to another place.
+### 1. wireless laptop can be moved from one place to another place.
 ### 2. Wi-Fi network communication devices without wire can reduce the cost of wires .
 ### 3. Wi-Fi setup and configuration is easy than cabling process.
 ### 4. It is completely safe and it will not interfere with any network.
+
+![](https://media3.picsearch.com/is?y-4aOKZYi9JDPkd2EC66FkROFqnsNPr8Cq7Z9lhqOwQ&height=288)
 
  |Sl.no| mechanical components used| electrical components used |mechanism/working principle identified|links|
  |-----|---------------------------|----------------------------|--------------------------------------|-----|
@@ -64,23 +66,23 @@ https://youtu.be/USt2KE5f24
   |4|idler|magnetic starter|it serves for transmit rotation rom one shaft to another|
   |5| oil tank strainer|excavator monitor| it is used to store oil |
   |6|planet gear|relay|it rotates around itself relative to the sun gear|
-  |7| pilot lever|pressure sensor| 
-  |8| break rod pins| engine|
-  |9|swing gear| hydraulic pumps| designed for direct flange attachment of a variable or fix displacement motor|
-  |10| swing bearing| ignition lock|reduces friction|
-  |11|filters| propel motor| the liquid water and liquid oil  droplets in the compressed air are separated| 
-  |12| cabs| swing motor| provide seat for one to control machine|
+  |7|swing gear| hydraulic pumps| designed for direct flange attachment of a variable or fix displacement motor|
+  |8| swing bearing| ignition lock|reduces friction|
+  |9|filters| propel motor| the liquid water and liquid oil  droplets in the compressed air are separated| 
+  |10| cabs| swing motor| provide seat for one to control machine|
 
 
 ----------------------------------------------------------------
+![](https://media5.picsearch.com/is?0_yMwZauKtZrG8T59te-7qLCubZBwn2ezUR8HQBjW6g&height=297)
+![](https://media5.picsearch.com/is?wKefYbfViCQNOk5ajCoCtLLcKaRmbun7GZBX9dZSA_0&height=91)
 
 # Citations referred for excavation bot
 ## Book:
 ### Editor:G.H Watson,R.L Tucker and J.K Waltor
 ### Page no: 245 to 252
-### Publishers:1993 ELsevier science publishers 
+### Publishers:1993 EL sevier science publishers 
 ### Title:Autonomous Machinery division
 ## Web page
 
 ## summary
-### Research of 3 components of a excavation robot,the manipulation system,the locomotion systems and the task planning system.For the manipulation system,autonomous control system with parallel lik manipulator has been developed.For the locmotion system an experimental vehicle with a hierarchically controlled hybrid legged /crawler system has been developed for task planning,a method using contact data and a cutting model of asoil has been proposed and simulation has been carried out.
+### Research of 3 components of a excavation robot,the manipulation system,the locomotion systems and the task planning system.For the manipulation system,autonomous control system with parallel like manipulator has been developed.For the locomotion system an experimental vehicle with a hierarchically controlled hybrid legged /crawler system has been developed for task planning,a method using contact data and a cutting model of a soil has been proposed and simulation has been carried out.
