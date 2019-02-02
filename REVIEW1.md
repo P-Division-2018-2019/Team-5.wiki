@@ -1,12 +1,12 @@
  # Excavation bot
  ## Introduction about Excavation bot
- ###  Excavation is the process of removing earth materials from ground. On small sides are in confined spaces,excavation may be carried out by manual means using tools such as picks,shovel sandhttps://github.com/P-Division-2018-2019/Team-5/wiki/_new wheel barrows. Excavation bot can  be as narrow as backhoe bucket or as wide as an open pit mine.All excavations are man made and have unsupported walls of earth or rock as its borders.
+ ###  Excavation is the process of removing earth materials from ground. On small sides are in confined spaces,excavation may be carried out by manual means using tools such as picks,shovel sand . https://github.com/P-Division-2018-2019/Team-5/wiki/_new wheel barrows. Excavation bot can  be as narrow as backhoe bucket or as wide as an open pit mine.All excavations are man made and have unsupported walls of earth or rock as its borders.
 ### An excavator is a useful machine that is utilized in construction, industries and other applications.It consists of an undercarriage that has wheels or tracks for the provision of mobility.Active research is being conducted to improve excavator characteristics,namely more ground clearance less noise and improvement in ride.The older excavator had an extended counter weight that was suspended at the machine rear. It provided additional lifting capability and the force for digging. The modern excavators have been designed such that the counter weight remains inside the track during swinging.  By searching information about existing products through internet,you-tube videos,journals patents,online sites we will be gaining knowledge related to our project.
 
 ![](https://images-na.ssl-images-amazon.com/images/I/915VpyFSO4L.jpg)
 
 ## Solutions for the problems 
-###  picks, shovel sand, wheel barrows, ploughs, back hoe, dragline ,suction excavator,long reach/long run, power shovels crawlers . 
+###  picks, shovel sand, wheel barrows, plough, back hoe, drag line ,suction excavator,long reach/long run, power shovels crawlers . 
 
 ## DIY's
 https://youtu.be/8CRMUKwrhUQ
@@ -17,13 +17,13 @@ https://youtu.be/USt2KE5f24
 
 ## List of components required by our project are;
 ###  wheels
-### Steppar motor
-### Steppar motor driver
+### Stepper motor
+### Stepper motor driver
 ### Jumper wire 
 ### bucket 
 ### wire stripper
-### bread board 440 pps
-### poteniometer
+### bread board 440 ppm
+### potentiometer
 ### 2 channel relay 
 ### D C motor
 ### cables
@@ -33,7 +33,7 @@ https://youtu.be/USt2KE5f24
 ### Relay module
 ### LED 
 ### Resistors
-### ardunio mego
+### arduino mego
 
 ## Working principles and construction;
 
@@ -56,7 +56,7 @@ https://youtu.be/USt2KE5f24
  |-----|---------------------------|----------------------------|--------------------------------------|-----|
   |1|bucket|charging valves|  used for surface mining or digging      |![](https://5.imimg.com/data5/RX/CE/MY-6448894/excavator-bucket-500x500.jpg)|
   |2| tooth|vane pump| it helps in digging|![](http://www.traderscity.com/board/userpix15/7726-dipper-tooth-excavator-digging-buckets-bucket-teeth-lip-1.jpg)
-  |3|wheel| Ardunio mego|Used in communication and in controlling or operating.Able to read input light on a sensor,a finger on a button or messages and turn it into output.|http://www.pcmshop.com/5484-large/kyosho-multi-spikes-tyres-on-inferno-neo-white-wheels-4.jpg
+  |3|wheel| Arduino mego|Used in communication and in controlling or operating.Able to read input light on a sensor,a finger on a button or messages and turn it into output.|http://www.pcmshop.com/5484-large/kyosho-multi-spikes-tyres-on-inferno-neo-white-wheels-4.jpg
   |4|idler|I R sensor|Infra red sensors that emits in order to sense some aspects of the surroundings,it can measure heat of the object as well as detect the motion.|https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg
   |5| spring|D C Motor| Convert direct electrical energy into mechanical energy |https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg
   |6|planet gear|2 Channel relay|Used to control various appliances and other equipment with large current.controls circuit by a low power signals.Designed for micro controller such as ardunio board.|https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/d/e/device17_1000.jpg
