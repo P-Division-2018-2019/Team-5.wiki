@@ -9,12 +9,16 @@
 ## Solutions for the problems 
 ###  picks, shovel sand, wheel barrows, plough, back hoe, drag line ,suction excavator,long reach/long run, power shovels crawlers . 
 
+![](https://blogs.nasa.gov/kennedy/wp-content/uploads/sites/246/2018/05/RMC-2018_Main-Photo.jpg)
+
 ## DIY's
 https://youtu.be/8CRMUKwrhUQ
 
 https://youtu.be/AhKcufVh9cA
 
 https://youtu.be/USt2KE5f24
+
+![](https://today.ucf.edu/files/2017/05/18160241_193836211134453_7267045133953007616_n1-396x396.jpg)
 
 ## List of components required by our project are;
 ###  wheels
