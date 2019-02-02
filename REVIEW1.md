@@ -59,8 +59,8 @@ https://youtu.be/USt2KE5f24
   |3|wheel| Ardunio mego|Used in communication and in controlling or operating.Able to read input light on a sensor,a finger on a button or messages and turn it into output.|
   |4|idler|I R sensor|Infra red sensors that emits in order to sense some aspects of the surroundings,it can measure heat of the object as well as detect the motion.|
   |5| oil tank strainer|D C Motor| Convert direct electrical energy into mechanical energy |
-  |6|planet gear|relay|it rotates around itself relative to the sun gear|
-  |7|swing gear| hydraulic pumps| designed for direct flange attachment of a variable or fix displacement motor|
+  |6|planet gear|2 Channel relay|Used to control various appliances and other equipment with large current.controls circuit by a low power signals.Designed for micro controller such as ardunio board.|
+  |7|swing gear|Poteniometer|It act as variable resistor,used to measure EMF of a given cell,the internal resistance of the cell contrl input for electric circuit used to adjust analog signals.|
   |8| swing bearing| ignition lock|reduces friction|
   |9|filters| propel motor| the liquid water and liquid oil  droplets in the compressed air are separated| 
   |10| cabs| swing motor| provide seat for one to control machine|
