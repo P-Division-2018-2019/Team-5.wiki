@@ -1,6 +1,6 @@
  # Excavation bot
  ## Introduction about Excavation bot
- ###  Excavation is the process of removing earth materials from ground. On small sides are in confined spaces,excavation may be carried out by manual means using tools such as picks,shovel sand wheel barrows. Excavation bot can  be as narrow as backhoe bucket or as wide as an open pit mine.All excavations are man made and have unsupported walls of earth or rock as its borders.
+ ###  Excavation is the process of removing earth materials from ground. On small sides are in confined spaces,excavation may be carried out by manual means using tools such as picks,shovel sandhttps://github.com/P-Division-2018-2019/Team-5/wiki/_new wheel barrows. Excavation bot can  be as narrow as backhoe bucket or as wide as an open pit mine.All excavations are man made and have unsupported walls of earth or rock as its borders.
 ### An excavator is a useful machine that is utilized in construction, industries and other applications.It consists of an undercarriage that has wheels or tracks for the provision of mobility.Active research is being conducted to improve excavator characteristics,namely more ground clearance less noise and improvement in ride.The older excavator had an extended counter weight that was suspended at the machine rear. It provided additional lifting capability and the force for digging. The modern excavators have been designed such that the counter weight remains inside the track during swinging.  By searching information about existing products through internet,you-tube videos,journals patents,online sites we will be gaining knowledge related to our project.
 
 ![](https://images-na.ssl-images-amazon.com/images/I/915VpyFSO4L.jpg)
@@ -60,10 +60,10 @@ https://youtu.be/USt2KE5f24
   |4|idler|I R sensor|Infra red sensors that emits in order to sense some aspects of the surroundings,it can measure heat of the object as well as detect the motion.|
   |5| oil tank strainer|D C Motor| Convert direct electrical energy into mechanical energy |
   |6|planet gear|2 Channel relay|Used to control various appliances and other equipment with large current.controls circuit by a low power signals.Designed for micro controller such as ardunio board.|
-  |7|swing gear|Poteniometer|It act as variable resistor,used to measure EMF of a given cell,the internal resistance of the cell contrl input for electric circuit used to adjust analog signals.|
+  |7|swing gear|Poteniometer|It act as variable resistor,used to measure EMF of a given cell,the internal resistance of the cell control input for electric circuit used to adjust analog signals.|
   |8| swing bearing|Bread board 440 pts|Make quick electric connection between components like resistor,Capacitor,LED and test electronic circuit and flow orderly.|
-  |9|filters| propel motor| the liquid water and liquid oil  droplets in the compressed air are separated| 
-  |10| cabs| swing motor| provide seat for one to control machine|
+  |9|Wire stripper| propel motor|Used to strip and cut wires.| 
+  |10| cabs| LED|It releases energy in the form of photons.It allows current to pass in 1 direction and glows when electricity passes through it.|
 
 
 ----------------------------------------------------------------
