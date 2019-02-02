@@ -83,7 +83,19 @@ https://youtu.be/USt2KE5f24
 
 
 ------.----------------------------------------------------------
+Solutions for our NEED STATEMENT
 
+https://youtu.be/AhKcufVh9cA
+
+It is a movable excavator which moves in all type of terrain as it has spikes on locomotors which decreases the accidents .it has four wheels with bucket which lifts the sand and put in trolley, the arm controlling bucket is movable in 360 degrees.It communicates with remote and produces the output.
+ 
+https://youtu.be/3hHBI-tloJw
+
+A lawn excavator which digs approx 10cm deep and put it in lorry accordingly with roller as locomotors .It has a plastic yellow body and can move anywhere without any problem.
+
+https://youtu.be/MEprqF36JKg
+
+It is movable excavator which digs by 2 buckets attached along with.Digs it approx 2 feet prepared at NASA competition.It not only digs but stores the content into a bucket which in installed in it earlier. 
 
 ![](https://media5.picsearch.com/is?0_yMwZauKtZrG8T59te-7qLCubZBwn2ezUR8HQBjW6g&height=297)
 
