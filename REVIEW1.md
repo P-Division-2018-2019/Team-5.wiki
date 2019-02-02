@@ -59,7 +59,7 @@ https://youtu.be/USt2KE5f24
  |Sl.no| mechanical components used| electrical components used |  mechanism/working principle identified    |links|
  |-----|---------------------------|----------------------------|--------------------------------------------|-----|
   |1|bucket|charging valves|  used for surface mining or digging      ||
-  |2| tooth|vane pump| it helps in digging|
+  |2| tooth|vane pump| it helps in digging|http://www.traderscity.com/board/userpix15/7726-dipper-tooth-excavator-digging-buckets-bucket-teeth-lip-1.jpg|https://www.phoenixequipmentsales.com/wp-content/uploads/2018/06/24in_Phoenix_ex_bucket1.jpg
   |3|wheel| Arduino mego|Used in communication and in controlling or operating.Able to read input light on a sensor,a finger on a button or messages and turn it into output.|http://www.pcmshop.com/5484-large/kyosho-multi-spikes-tyres-on-inferno-neo-white-wheels-4.jpg
   |4|idler|I R sensor|Infra red sensors that emits in order to sense some aspects of the surroundings,it can measure heat of the object as well as detect the motion.|https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg
   |5| spring|D C Motor| Convert direct electrical energy into mechanical energy |https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg
