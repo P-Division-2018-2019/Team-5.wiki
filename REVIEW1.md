@@ -64,8 +64,7 @@ https://youtu.be/USt2KE5f24
   |8| swing bearing|Bread board 440 pts|Make quick electric connection between components like resistor,Capacitor,LED and test electronic circuit and flow orderly.|
   |9|Wire stripper| propel motor|Used to strip and cut wires.| 
   |10| cabs| LED|It releases energy in the form of photons.It allows current to pass in 1 direction and glows when electricity passes through it.|
-
-
+|11|Toy servo SG90||Tiny and light weight with high output power ca rotate 180 degrees.It can be controlled by a duration of applied pulse to its control PIN.It is used to rotate an object.|
 ----------------------------------------------------------------
 ![](https://media5.picsearch.com/is?0_yMwZauKtZrG8T59te-7qLCubZBwn2ezUR8HQBjW6g&height=297)
 ![](https://media5.picsearch.com/is?wKefYbfViCQNOk5ajCoCtLLcKaRmbun7GZBX9dZSA_0&height=91)
