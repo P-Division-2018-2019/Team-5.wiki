@@ -82,8 +82,9 @@ https://youtu.be/USt2KE5f24
 |15||Adapter|External power supply allows portability of equipment powered by either mains or battery.|http://cdn.shopify.com/s/files/1/0004/5750/6867/products/Screen_Shot_2018-02-15_at_1.22.06_AM_grande_0fd4ebb1-b609-4a63-81ef-7c0b5896e011_600x600.png?v=1524757678
 
 
-------.----------------------------------------------------------
-Solutions for our NEED STATEMENT
+----------------------------------------------------------------
+
+##Solutions for our NEED STATEMENT
 
 https://youtu.be/AhKcufVh9cA
 
@@ -108,7 +109,6 @@ It is movable excavator which digs by 2 buckets attached along with.Digs it appr
 ### Page no: 245 to 252
 ### Publishers:1993 EL sevier science publishers 
 ### Title:Autonomous Machinery division
-## Web page
 
 ## summary
 ### Research of 3 components of a excavation robot,the manipulation system,the locomotion systems and the task planning system.For the manipulation system,autonomous control system with parallel like manipulator has been developed.For the locomotion system an experimental vehicle with a hierarchically controlled hybrid legged /crawler system has been developed for task planning,a method using contact data and a cutting model of a soil has been proposed and simulation has been carried out.
