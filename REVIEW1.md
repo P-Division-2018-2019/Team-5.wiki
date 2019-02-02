@@ -57,8 +57,8 @@ https://youtu.be/USt2KE5f24
   |1|bucket|charging valves|  used for surface mining or digging      ||
   |2| tooth|vane pump| it helps in digging|
   |3|wheel| Ardunio mego|Used in communication and in controlling or operating.Able to read input light on a sensor,a finger on a button or messages and turn it into output.|
-  |4|idler|magnetic starter|it serves for transmit rotation rom one shaft to another|
-  |5| oil tank strainer|excavator monitor| it is used to store oil |
+  |4|idler|I R sensor|Infra red sensors that emits in order to sense some aspects of the surroundings,it can measure heat of the object as well as detect the motion.|
+  |5| oil tank strainer|D C Motor| Convert direct electrical energy into mechanical energy |
   |6|planet gear|relay|it rotates around itself relative to the sun gear|
   |7|swing gear| hydraulic pumps| designed for direct flange attachment of a variable or fix displacement motor|
   |8| swing bearing| ignition lock|reduces friction|
