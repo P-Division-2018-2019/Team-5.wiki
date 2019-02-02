@@ -59,7 +59,9 @@ https://youtu.be/USt2KE5f24
 ### 3. Wi-Fi setup and configuration is easy than cabling process.
 ### 4. It is completely safe and it will not interfere with any network.
 
+
 http://siamagazin.com/wp-content/uploads/2017/08/24gh4h-min.jpg
+
 
  |Sl.no| mechanical components used| electrical components used |  mechanism/working principle identified    |links|
  |-----|---------------------------|----------------------------|--------------------------------------------|-----|
