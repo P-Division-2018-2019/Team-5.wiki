@@ -58,12 +58,12 @@ https://youtu.be/USt2KE5f24
   |2| tooth|vane pump| it helps in digging|
   |3|wheel| Ardunio mego|Used in communication and in controlling or operating.Able to read input light on a sensor,a finger on a button or messages and turn it into output.|
   |4|idler|I R sensor|Infra red sensors that emits in order to sense some aspects of the surroundings,it can measure heat of the object as well as detect the motion.|
-  |5| oil tank strainer|D C Motor| Convert direct electrical energy into mechanical energy |
+  |5| spring|D C Motor| Convert direct electrical energy into mechanical energy |
   |6|planet gear|2 Channel relay|Used to control various appliances and other equipment with large current.controls circuit by a low power signals.Designed for micro controller such as ardunio board.|
   |7|swing gear|Poteniometer|It act as variable resistor,used to measure EMF of a given cell,the internal resistance of the cell control input for electric circuit used to adjust analog signals.|
   |8| swing bearing|Bread board 440 pts|Make quick electric connection between components like resistor,Capacitor,LED and test electronic circuit and flow orderly.|
   |9|Wire stripper| propel motor|Used to strip and cut wires.| 
-  |10| cabs| LED|It releases energy in the form of photons.It allows current to pass in 1 direction and glows when electricity passes through it.|
+  |10| cables| LED|It releases energy in the form of photons.It allows current to pass in 1 direction and glows when electricity passes through it.|
 |11|Toy servo SG90||Tiny and light weight with high output power ca rotate 180 degrees.It can be controlled by a duration of applied pulse to its control PIN.It is used to rotate an object.|
 |12|Stepper motor 28BYJ48||Device convert electrical power to Mechanical power used to praise postioning with motor.|
 |13|Stepper motor driver||It is used to drive the stepper motor|
