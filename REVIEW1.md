@@ -10,8 +10,11 @@
 ###  picks, shovel sand, wheel barrows, plough, back hoe, drag line ,suction excavator,long reach/long run, power shovels crawlers . 
 
 ![](https://blogs.nasa.gov/kennedy/wp-content/uploads/sites/246/2018/05/RMC-2018_Main-Photo.jpg)
+The types of excavators are
+Cable operated excavator:Extensive maintenance requirements,low working performance,many moving elements(manifold potential failures,complicated  driving system  
 
 ## DIY's
+
 https://youtu.be/8CRMUKwrhUQ
 
 https://youtu.be/AhKcufVh9cA
@@ -55,6 +58,8 @@ https://youtu.be/USt2KE5f24
 ### 2. Wi-Fi network communication devices without wire can reduce the cost of wires .
 ### 3. Wi-Fi setup and configuration is easy than cabling process.
 ### 4. It is completely safe and it will not interfere with any network.
+
+http://siamagazin.com/wp-content/uploads/2017/08/24gh4h-min.jpg
 
  |Sl.no| mechanical components used| electrical components used |  mechanism/working principle identified    |links|
  |-----|---------------------------|----------------------------|--------------------------------------------|-----|
