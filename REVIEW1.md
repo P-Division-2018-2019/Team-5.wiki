@@ -69,9 +69,9 @@ https://youtu.be/USt2KE5f24
   |9|Wire stripper| propel motor|Used to strip and cut wires.| https://images.homedepot-static.com/productImages/fb7acce3-a324-44bc-bd61-d986debf51a0/svn/gardner-bender-wire-strippers-gs-355-64_1000.jpg
   |10| cables| LED|It releases energy in the form of photons.It allows current to pass in 1 direction and glows when electricity passes through it.cables-Aim to avoid accidents. |https://previews.123rf.com/images/scanrail/scanrail1305/scanrail130500034/19706682-set-of-color-3-mm-led-diodes-isolated-on-white-background.jpg
 |11|Toy servo SG90||Tiny and light weight with high output power ca rotate 180 degrees.It can be controlled by a duration of applied pulse to its control PIN.It is used to rotate an object.|https://sc01.alicdn.com/kf/HTB1GqqyGVXXXXaIapXXq6xXFXXXo/200926440/HTB1GqqyGVXXXXaIapXXq6xXFXXXo.jpg
-|12|Stepper motor 28BYJ48||Device convert electrical power to Mechanical power used to praise postioning with motor.|https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563
-|13|Stepper motor driver||It is used to drive the stepper motor|https://www.makerlab-electronics.com/my_uploads/2015/12/dq420ma-2a-stepper-motor-driver-1.jpg
-|14|Jumper wire||Used to connect female header pin of any development board of ardunio to  other development board having male connector.|https://cdn.sparkfun.com//assets/parts/3/7/0/4/11026-Jumper_Wires_Standard_7in._M_M_-_30_AWG__30_Pack_-01.jpg
+|12||Stepper motor 28BYJ48|Device convert electrical power to Mechanical power used to praise postioning with motor.|https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563
+|13||Stepper motor driver|It is used to drive the stepper motor|https://www.makerlab-electronics.com/my_uploads/2015/12/dq420ma-2a-stepper-motor-driver-1.jpg
+|14||Jumper wire|Used to connect female header pin of any development board of ardunio to  other development board having male connector.|https://cdn.sparkfun.com//assets/parts/3/7/0/4/11026-Jumper_Wires_Standard_7in._M_M_-_30_AWG__30_Pack_-01.jpg
 |15||Adapter|External power supply allows portability of equipment powered by either mains or battery.|http://cdn.shopify.com/s/files/1/0004/5750/6867/products/Screen_Shot_2018-02-15_at_1.22.06_AM_grande_0fd4ebb1-b609-4a63-81ef-7c0b5896e011_600x600.png?v=1524757678
 
 
