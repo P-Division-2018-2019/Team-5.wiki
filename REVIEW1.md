@@ -16,34 +16,28 @@ https://youtu.be/AhKcufVh9cA
 https://youtu.be/USt2KE5f24
 
 ## List of components required by our project are;
-###  boom
-### engine /hydraulic pump
-### counter weight
-### track frame 
-### shoe/base                                          
-### cab
-### bucket
-### arm
-### track chain
-### front idler
-### control valve 
-### sprocket
-### track pad
-### H-link
-### bucket cylinder
+###  wheels
+### Steppar motor
+### Steppar motor driver
+### Jumper wire 
+### bucket 
+### wire stripper
+### bread board 440 pps
+### poteniometer
+### 2 channel relay 
+### D C motor
+### cables
+### spring
 ### bucket teeth
 ### IR sensor 
-### Relay module 
+### Relay module
 ### LED 
 ### Resistors
-### Adapters
+### ardunio mego
 
 ## Working principles and construction;
-### The machine will be composed of engine, transmission system, working device , electrical part , cab and hood . Among them , the mechanical and hydraulic torque converter,coupling assembly ,planetary gear type power shift transmission,central transmission , steering clutch and steering brake , final drive and walking system.
-### The power output mechanisms drives the working pump in hydraulic system variable speed pump ,variable torque system and sprocket wheel represents the final transmission . The crawler board includes the track assembly and the platform frame .A system of walking with the assembly of suspension device . 
 
  ### Construction includes 
-### The machine will consisting of tractor that is fitted with a dozer blade.Often,bulldozers are large and extrmely powerful tracked vehicles. The tracks give them amazing ground mobility and hold through very rough terrain.Wide tracks on the other hand,help to distribute the weight  The blade of the bulldozer is the heavy piece of metal plate that is installed on the front .The blade pushes things around.
 
  ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fjooinn.com%2Fimages%2Fexcavator-1.jpg&imgrefurl=https%3A%2F%2Fjooinn.com%2Fexcavator-4.html&docid=6fy7GXjHAxEoMM&tbnid=0q0GGUZ9Jmm1oM%3A&vet=10ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0..i&w=1344&h=1500&bih=657&biw=1366&q=excavator%20pictures&ved=0ahUKEwj--7W8h5rgAhWBV30KHdskDPMQMwixASg9MD0&iact=mrc&uact=8)
  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1po0nS7SeXhRc_8sFUcI1ZaOQZqyHFHhdhcAjnRbDBnVu2RR)
