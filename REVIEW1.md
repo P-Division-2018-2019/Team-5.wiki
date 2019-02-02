@@ -65,8 +65,11 @@ https://youtu.be/USt2KE5f24
   |9|Wire stripper| propel motor|Used to strip and cut wires.| 
   |10| cabs| LED|It releases energy in the form of photons.It allows current to pass in 1 direction and glows when electricity passes through it.|
 |11|Toy servo SG90||Tiny and light weight with high output power ca rotate 180 degrees.It can be controlled by a duration of applied pulse to its control PIN.It is used to rotate an object.|
-|12|Steppar motor 28BYJ48||Device convert electrical power to Mechanical power used to praise postioning with motor.|
-----------------------------------------------------------------
+|12|Stepper motor 28BYJ48||Device convert electrical power to Mechanical power used to praise postioning with motor.|
+|13|Stepper motor driver||It is used to drive the stepper motor|
+|14|Jumper wire||Used to connect female header pin of any development board of ardunio to  other development board having male connector.|
+|15||Adapter|External power supply allows portability of equipment powered by either mains or battery.|
+------.----------------------------------------------------------
 ![](https://media5.picsearch.com/is?0_yMwZauKtZrG8T59te-7qLCubZBwn2ezUR8HQBjW6g&height=297)
 ![](https://media5.picsearch.com/is?wKefYbfViCQNOk5ajCoCtLLcKaRmbun7GZBX9dZSA_0&height=91)
 
