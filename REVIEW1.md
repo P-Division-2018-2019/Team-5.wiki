@@ -56,7 +56,7 @@ https://youtu.be/USt2KE5f24
  |-----|---------------------------|----------------------------|--------------------------------------|-----|
   |1|bucket|charging valves|  used for surface mining or digging      ||
   |2| tooth|vane pump| it helps in digging|
-  |3| sprocket|solenoid|It is  profiled wheel with teeth , cocks or mesh with a chain, track or other perforated indendted material|
+  |3|wheel| Ardunio mego|Used in communication and in controlling or operating.Able to read input light on a sensor,a finger on a button or messages and turn it into output.|
   |4|idler|magnetic starter|it serves for transmit rotation rom one shaft to another|
   |5| oil tank strainer|excavator monitor| it is used to store oil |
   |6|planet gear|relay|it rotates around itself relative to the sun gear|
