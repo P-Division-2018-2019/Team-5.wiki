@@ -21,6 +21,7 @@ https://youtu.be/USt2KE5f24
 ![](https://today.ucf.edu/files/2017/05/18160241_193836211134453_7267045133953007616_n1-396x396.jpg)
 
 ## List of components required by our project are;
+
 ###  wheels
 ### Stepper motor
 ### Stepper motor driver
@@ -75,7 +76,11 @@ https://youtu.be/USt2KE5f24
 
 
 ------.----------------------------------------------------------
+
+
 ![](https://media5.picsearch.com/is?0_yMwZauKtZrG8T59te-7qLCubZBwn2ezUR8HQBjW6g&height=297)
+
+
 ![](https://media5.picsearch.com/is?wKefYbfViCQNOk5ajCoCtLLcKaRmbun7GZBX9dZSA_0&height=91)
 
 # Citations referred for excavation bot
