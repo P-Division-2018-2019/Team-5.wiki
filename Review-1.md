@@ -7,20 +7,20 @@
 
 |  Questions such as         |        This question helps the designer to  |
 |----------------------------|---------------------------------------------|
-|1. What must be the weight of the machine?|                               |
-|2. What must be the cost of the machine?|                              |
-|3. How much weight should it lift?|                                    |
-|4. What type of energy you want to provide to machine?|                |
-|5. What are the dimensions of the bot?|                                   |        
-|6. How many wheels are needed?|                                    |
-|7. What must be the dimensions of the spike?|                          |
-|8. What type of technology is needed to reflex(interact)?|                         |
-|9. In what type of terrain should it move?|                                |
-|10.What type of notification needed to denote the'end of work'?|                    |
-|11.What must be the battery life?|                             |
-|12.What must be the rate of digging?|                             |
-|13.Should it be portable?|                              |
-|14.How depth should it dig?|                                        |
+|1. What must be the weight of the machine?| Identify clients objective                              |
+|2. What must be the cost of the machine?|    Identify clients objective                            |
+|3. How much weight should it lift?|    Identify clients objective                                  |
+|4. What type of energy you want to provide to machine?|  Identify clients objective                |
+|5. What are the dimensions of the bot?|               Identify constraints                     |        
+|6. How many wheels are needed?|          Identify constraints                             |
+|7. What must be the dimensions of the spike?|     Identify constraints                      |
+|8. What type of technology is needed to reflex(interact)?|   Identify constraints                       |
+|9. In what type of terrain should it move?|       Establish functions                         |
+|10.What type of notification needed to denote the'end of work'?|  Establish functions                   |
+|11.What must be the battery life?|              Establish functions                |
+|12.What must be the rate of digging?|   Establish functions                           |
+|13.Should it be portable?|                               Establish functions|
+|14.How depth should it dig?|                    Establish functions                     |
 
 
  
@@ -87,7 +87,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 ### 3. Portable
 ### 4. Affordable
 ### 5. User friendly
-###  
+
 
 ---------------------------------------------------------------------------------------------------------------------
 ## Problem definition 1.1
@@ -99,7 +99,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 ### 2. Weight should not exceed 1.5 Kg.
 ### 3. It should lift a weight of 500 g.
 ### 4. Spikes should not exceed 1 cm length.
-### 5. It should dig a depth of at most 15 cm.
+### 5. It should dig a depth of at most 10 cm.
 
 -------------------------------------------------------------------------------------------------------------------
 ### Problem definition 1.2 
