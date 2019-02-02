@@ -59,16 +59,18 @@ https://youtu.be/USt2KE5f24
   |3|wheel| Ardunio mego|Used in communication and in controlling or operating.Able to read input light on a sensor,a finger on a button or messages and turn it into output.|http://www.pcmshop.com/5484-large/kyosho-multi-spikes-tyres-on-inferno-neo-white-wheels-4.jpg
   |4|idler|I R sensor|Infra red sensors that emits in order to sense some aspects of the surroundings,it can measure heat of the object as well as detect the motion.|https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg
   |5| spring|D C Motor| Convert direct electrical energy into mechanical energy |https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg
-  |6|planet gear|2 Channel relay|Used to control various appliances and other equipment with large current.controls circuit by a low power signals.Designed for micro controller such as ardunio board.|
-  |7|swing gear|Poteniometer|It act as variable resistor,used to measure EMF of a given cell,the internal resistance of the cell control input for electric circuit used to adjust analog signals.|
-  |8| swing bearing|Bread board 440 pts|Make quick electric connection between components like resistor,Capacitor,LED and test electronic circuit and flow orderly.|
-  |9|Wire stripper| propel motor|Used to strip and cut wires.| 
-  |10| cables| LED|It releases energy in the form of photons.It allows current to pass in 1 direction and glows when electricity passes through it.cables-Aim to avoid accidents. |
-|11|Toy servo SG90||Tiny and light weight with high output power ca rotate 180 degrees.It can be controlled by a duration of applied pulse to its control PIN.It is used to rotate an object.|
-|12|Stepper motor 28BYJ48||Device convert electrical power to Mechanical power used to praise postioning with motor.|
-|13|Stepper motor driver||It is used to drive the stepper motor|
+  |6|planet gear|2 Channel relay|Used to control various appliances and other equipment with large current.controls circuit by a low power signals.Designed for micro controller such as ardunio board.|https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/d/e/device17_1000.jpg
+  |7|swing gear|Poteniometer|It act as variable resistor,used to measure EMF of a given cell,the internal resistance of the cell control input for electric circuit used to adjust analog signals.|https://www.amplifiedparts.com/sites/default/files/uc_products/r-m_0_1.png
+  |8| swing bearing|Bread board 440 pts|Make quick electric connection between components like resistor,Capacitor,LED and test electronic circuit and flow orderly.|https://images-na.ssl-images-amazon.com/images/I/91Sb6QABcZL._SL1500_.jpg
+  |9|Wire stripper| propel motor|Used to strip and cut wires.| https://images.homedepot-static.com/productImages/fb7acce3-a324-44bc-bd61-d986debf51a0/svn/gardner-bender-wire-strippers-gs-355-64_1000.jpg
+  |10| cables| LED|It releases energy in the form of photons.It allows current to pass in 1 direction and glows when electricity passes through it.cables-Aim to avoid accidents. |https://previews.123rf.com/images/scanrail/scanrail1305/scanrail130500034/19706682-set-of-color-3-mm-led-diodes-isolated-on-white-background.jpg
+|11|Toy servo SG90||Tiny and light weight with high output power ca rotate 180 degrees.It can be controlled by a duration of applied pulse to its control PIN.It is used to rotate an object.|https://sc01.alicdn.com/kf/HTB1GqqyGVXXXXaIapXXq6xXFXXXo/200926440/HTB1GqqyGVXXXXaIapXXq6xXFXXXo.jpg
+|12|Stepper motor 28BYJ48||Device convert electrical power to Mechanical power used to praise postioning with motor.|https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563
+|13|Stepper motor driver||It is used to drive the stepper motor|https://www.makerlab-electronics.com/my_uploads/2015/12/dq420ma-2a-stepper-motor-driver-1.jpg
 |14|Jumper wire||Used to connect female header pin of any development board of ardunio to  other development board having male connector.|
 |15||Adapter|External power supply allows portability of equipment powered by either mains or battery.|
+
+
 ------.----------------------------------------------------------
 ![](https://media5.picsearch.com/is?0_yMwZauKtZrG8T59te-7qLCubZBwn2ezUR8HQBjW6g&height=297)
 ![](https://media5.picsearch.com/is?wKefYbfViCQNOk5ajCoCtLLcKaRmbun7GZBX9dZSA_0&height=91)
