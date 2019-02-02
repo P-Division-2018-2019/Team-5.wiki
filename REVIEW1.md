@@ -61,7 +61,7 @@ https://youtu.be/USt2KE5f24
   |5| oil tank strainer|D C Motor| Convert direct electrical energy into mechanical energy |
   |6|planet gear|2 Channel relay|Used to control various appliances and other equipment with large current.controls circuit by a low power signals.Designed for micro controller such as ardunio board.|
   |7|swing gear|Poteniometer|It act as variable resistor,used to measure EMF of a given cell,the internal resistance of the cell contrl input for electric circuit used to adjust analog signals.|
-  |8| swing bearing| ignition lock|reduces friction|
+  |8| swing bearing|Bread board 440 pts|Make quick electric connection between components like resistor,Capacitor,LED and test electronic circuit and flow orderly.|
   |9|filters| propel motor| the liquid water and liquid oil  droplets in the compressed air are separated| 
   |10| cabs| swing motor| provide seat for one to control machine|
 
