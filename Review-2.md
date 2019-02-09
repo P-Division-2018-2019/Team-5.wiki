@@ -21,4 +21,24 @@
 |3| Lifting of the material.|
 |4| displacing the material.|
 |5|Loading the container.|
- 
+|6|Buzzer.|
+  
+
+
+## Sub-Functions
+
+1. Motion of the bot in both rotational and transitional.
+
+i. 
+
+2. Digging
+
+i.   Locating the position to dig.   
+ii.  Bend to reach that position.
+iii. 
+iv.  Start digging.
+
+3.Lifting the material
+
+i.  After digging it should collect material.
+ii. Lift the collected materials.
