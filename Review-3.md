@@ -15,6 +15,12 @@
 |Material Interaction |                   |           |           |           |
 |Spatial Interaction  |                   |           |           |           |
 
+### Explanation
+
+
+
+
+
 ### For   SUBSYSTEM 2   
                                              
 |Systems              |subsystem 1        |subsystem 3|subsystem 4|subsystem 5|
@@ -23,6 +29,10 @@
 |Data Interaction     |                   |           |           |           |
 |Material Interaction |                   |           |           |           |
 |Spatial Interaction  |                   |           |           |           |
+
+### Explanation
+
+
 
 
 ### For  SUBSYSTEM 3    
@@ -34,6 +44,12 @@
 |Material Interaction |                   |           |           |           |
 |Spatial Interaction  |                   |           |           |           |
 
+### Explanation 
+
+
+
+
+
 
 ### For    SUBSYSTEM 4  
                     
@@ -43,6 +59,11 @@
 |Data Interaction     |                   |           |           |           |
 |Material Interaction |                   |           |           |           |
 |Spatial Interaction  |                   |           |           |           |
+
+### Explanation
+
+
+
 
 
 ### For     SUBSYSTEM 5 
@@ -54,5 +75,6 @@
 |Material Interaction |                   |           |           |           |
 |Spatial Interaction  |                   |           |           |           |
 
+### Explanation
 
 
