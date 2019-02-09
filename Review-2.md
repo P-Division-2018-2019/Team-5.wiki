@@ -48,7 +48,7 @@ ii. Lift the collected materials.
 ### 4. Transporting
 
 i.   After lifting it should move to the target.
-
+ii.  Detect and sense the position of container.
 
 ### 5. Loading the container
 
