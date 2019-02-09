@@ -27,26 +27,34 @@
 
 ## Sub-Functions
 
-1. Motion of the bot in both rotational and transitional.
+### 1. Motion of the bot in both rotational and transitional.
+
 i.  
 
-2. Digging
+### 2. Digging
+
 i.   Locating the position to dig.   
 ii.  Bend to reach that position.
 iii. 
 iv.  Start digging.
 
-3. Scooping the material
+### 3. Scooping the material
+
 i.  After digging it should collect material.
 ii. Lift the collected materials.
 
-4. Transporting
+
+### 4. Transporting
+
 i.   After lifting it should move to the target.
 
-5. Loading the container
+
+### 5. Loading the container
+
 i. Place the material in the container.
 
-6. Buzzer
+### 6. Buzzer
+
 i. After completion notifies us.
 
 
@@ -55,7 +63,7 @@ i. After completion notifies us.
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
 Locomotion|crawler|stud Tyre|rail|spike Tyre|
-Digging   |
+Digging   |front rotater buckets|side rotater buckets|single bucket|tubs|
 Buzzer    |Light|Sound|Vibrate|Display|
 
 Concept 1
