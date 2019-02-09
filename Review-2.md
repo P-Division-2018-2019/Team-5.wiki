@@ -56,7 +56,8 @@ i. Place the material in the container.
 
 ### 6. Buzzer
 
-i. After completion notifies us.
+i.It senses the completion of work.
+ii. After completion notifies us.
 
 
 ## Morphological chart
