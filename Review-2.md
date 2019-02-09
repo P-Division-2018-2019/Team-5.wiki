@@ -29,13 +29,14 @@
 
 ### 1. Motion of the bot in both rotational and transitional.
 
-i.  
+i. Receiving the signal
+ii. Scanning the signal.
 
 ### 2. Digging
 
 i.   Locating the position to dig.   
 ii.  Bend to reach that position.
-iii. 
+iii. Loosen the material with teeth.
 iv.  Start digging.
 
 ### 3. Scooping the material
