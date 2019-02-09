@@ -6,7 +6,7 @@
 |              |Displacing the material|
 
 ## BLACK BOX
-|Input                            |        Processing              |      Output              |
+|Input                            |         Processing             |      Output              |
 |---------------------------------|--------------------------------|--------------------------|                         
 |Electricity                      |                                |    Digging               |                                             |                                 |           SYSTEM               |     Lifting              |
 |                                 |                                |    Locomotion            |
