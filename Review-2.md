@@ -6,12 +6,12 @@
 |              |Displacing the material|
 
 ## BLACK BOX
-
-Electricity                |---------------------------------------------|
-                           |                                             |                                     
-                           |                  SYSTEM                     |
-                           |                                             |
-                           |---------------------------------------------|
+|Input                            |        Processing              |      Output              |
+|---------------------------------|--------------------------------|--------------------------|                         
+|Electricity                      |                                |    Digging               |                                             |                                 |           SYSTEM               |     Lifting              |
+|                                 |                                |    Locomotion            |
+|                                 |                                | Displacing the material  |
+                           
 
 
 |serial no.|Functions|
