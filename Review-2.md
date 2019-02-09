@@ -18,8 +18,8 @@
 |----------|---------|
 |1| Motion of the bot in both rotational and transitional.|
 |2|Digging of Land.|
-|3| Lifting of the material.|
-|4| displacing the material.|
+|3| Scooping of the material.|
+|4| Transporting.|
 |5|Loading the container.|
 |6|Buzzer.|
   
@@ -36,24 +36,27 @@ ii.  Bend to reach that position.
 iii. 
 iv.  Start digging.
 
-3. Lifting the material
+3. Scooping the material
 i.  After digging it should collect material.
 ii. Lift the collected materials.
 
-4. Displacing the material
+4. Transporting
 i.   After lifting it should move to the target.
 
 5. Loading the container
 i. Place the material in the container.
 
 6. Buzzer
-i. After completion
+i. After completion notifies us.
 
 
+## Morphological chart
 
-
-
-
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|---------|------|------|------|------|
+Locomotion|crawler|stud Tyre|rail|spike Tyre|
+Digging   |
+Buzzer    |Light|Sound|Vibrate|Display|
 
 
 
