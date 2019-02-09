@@ -59,5 +59,14 @@ Digging   |
 Buzzer    |Light|Sound|Vibrate|Display|
 
 
+concept 2
+
+![](https://i.ytimg.com/vi/sX0TLCB8mkg/maxresdefault.jpg)
+
+Concept 4
+
+![](https://blogs.solidworks.com/teacher/wp-content/uploads/sites/3/6a00d83451706569e201538f0a4557970b.jpg)
+
+
 
 
