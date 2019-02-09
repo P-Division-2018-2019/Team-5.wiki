@@ -5,7 +5,13 @@
 |              |Locomotion|
 |              |Displacing the material|
 
+## BLACK BOX
 
+Electricity                |---------------------------------------------|
+                           |                                             |                                     
+                           |                  SYSTEM                     |
+                           |                                             |
+                           |---------------------------------------------|
 
 
 |serial no.|Functions|
