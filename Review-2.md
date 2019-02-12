@@ -16,14 +16,14 @@ Principle of Excavator
 |---------------------------------|--------------------------------|--------------------------|                         
 |Electricity                      |                                |    Digging               |                                             |Signal                           |           SYSTEM               |     Lifting              |
 |Sand                             |                                |    Locomotion            |
-|                                 |                                | Displacing the material  |
+| Signals                         |                                | Displacing the material  |
                            
 
 
 |serial no.|Functions|
 |----------|---------|
-|1| Motion of the bot in both rotational and transitional.|
-|2|Digging of Land.|
+|1| Motion of the bot in both rotational and transitional(Right,Left,Forward,Backward).|
+|2|Digging of Land by arm movement.|
 |3| Scooping of the material.|
 |4| Transporting.|
 |5|Loading the container.|
