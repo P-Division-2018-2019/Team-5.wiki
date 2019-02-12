@@ -4,15 +4,15 @@
 |input|output|
 |-----|------|
 |Electricity   | Digging  |
-|              |Lifting   |
-|              |Locomotion|
+|Sand          |Lifting   |
+|Signals       |Locomotion|
 |              |Displacing the material|
 
 ## BLACK BOX
 |Input                            |         Processing             |      Output              |
 |---------------------------------|--------------------------------|--------------------------|                         
-|Electricity                      |                                |    Digging               |                                             |                                 |           SYSTEM               |     Lifting              |
-|                                 |                                |    Locomotion            |
+|Electricity                      |                                |    Digging               |                                             |Sand                             |           SYSTEM               |     Lifting              |
+|Signals                          |                                |    Locomotion            |
 |                                 |                                | Displacing the material  |
                            
 
