@@ -110,9 +110,9 @@
 |Rate of Digging|8|+|Datum|++|+|
 |Battery Life|9|++|Datum|-|--|
 |User friendly|5|++|Datum|+|+|
-|+Score||||||
-|-Score||||||
-|Total ||||||
+|+Score||55|0|21|20|
+|-Score||0|0|-29|-30|
+|Total ||55|0|-8|-10|
 
 The Best Concept Selected is ### Design idea 1
 
