@@ -130,12 +130,12 @@ The Best Concept Selected is ### Design idea 1
 ||Rate of Digging|||
 ||Battery Life|||
 ||User Friendly|||
-|3||Portable|||
+|3|Portable|||
 ||Affordable|||
 ||Rate of Digging|||
 ||Battery Life|||
 ||User Friendly|||
-|4||Portable|||
+|4|Portable|||
 ||Affordable|||
 ||Rate of Digging|||
 ||Battery Life|||
