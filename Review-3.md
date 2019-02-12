@@ -118,6 +118,6 @@ The Best Concept Selected is ### Design idea 1
 
 ### Justifications
 
-
+|Design idea 1|Objective|Score Given|Justification|
 
 
