@@ -110,4 +110,14 @@
 |Rate of Digging||||||
 |Battery Life|||||||
 |User freindly||||||
+|+Score||||||
+|-Score||||||
+|Total ||||||
+
+The Best Concept Selected is ### Design idea 1
+
+### Justifications
+
+
+
 
