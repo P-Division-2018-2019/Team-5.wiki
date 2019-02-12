@@ -3,13 +3,13 @@
 |1| Locomotion system     |
 |2| Task planning system  |
 |3| Manipulation system   |
-|4|                       |
+|4| Interaction system    |
 |5|                       |
 
-### For    SUBSYSTEM 1-Lo  
+### For    SUBSYSTEM 1-Locomotion system  
                                              
-|Systems              |subsystem 2        |subsystem 3|subsystem 4|subsystem 5|
-|---------------------|-------------------|-----------|-----------|-----------|
+|Systems              |Task planning system|Manipulation system|Interaction system |subsystem 5|
+|---------------------|--------------------|-------------------|-------------------|-----------|
 |Energy Interaction   |                   |           |           |           |
 |Data Interaction     |                   |           |           |           |
 |Material Interaction |                   |           |           |           |
@@ -120,11 +120,11 @@ The Best Concept Selected is ### Design idea 1
 
 |Design idea 1|Objective|Score Given|Justification|
 |-------------|---------|-----------|-------------|
-|1|Portable|||
-||Affordable|||
-||Rate of Digging|||
-||Battery Life|||
-||User Friendly|||
+|1|Portable|7|light weight,spiked wheels allow them to move in any terrain easily|
+||Affordable|12||
+||Rate of Digging|8||
+||Battery Life|18||
+||User Friendly|10||
 |2|Portable|||
 ||Affordable|||
 ||Rate of Digging|||
