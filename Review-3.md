@@ -130,11 +130,11 @@ The Best Concept Selected is ### Design idea 1
 ||Rate of Digging|0|datum|
 ||Battery Life|0|datum|
 ||User Friendly|0|datum|
-|3|Portable|||
-||Affordable|||
-||Rate of Digging|||
-||Battery Life|||
-||User Friendly|||
+|3|Portable||due to more components used,it is heavy and rubber would not support to move in all terrain|
+||Affordable||due to more components,it is very expensive |
+||Rate of Digging||It has a very high rate of digging as many buckets are attached|
+||Battery Life||as there are heavy and more components present,lot of energy is required to do work|
+||User Friendly||It is very amicable with userby remote(antenna)|
 |4|Portable|||
 ||Affordable|||
 ||Rate of Digging|||
