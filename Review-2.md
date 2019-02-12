@@ -4,7 +4,7 @@
 Principle of Excavator
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
 
-|input|output|
+|Input|Output|
 |-----|------|
 |Electricity   | Digging  |
 |Sand          |Lifting   |
@@ -19,6 +19,7 @@ Principle of Excavator
 | Signals                         |                                | Displacing the material  |
                            
 
+### Functions
 
 |serial no.|Functions|
 |----------|---------|
@@ -64,7 +65,7 @@ ii.  Detect and sense the position of container.
 
 ### 5. Loading the container
 
-i. Place the material in the container.
+i. Place the material in the container by lowering its arm.
 
 ### 6. Buzzer
 
@@ -84,6 +85,8 @@ ii. After completion notifies us.
 Locomotion|crawler|stud Tyre|rail|spike Tyre|
 Digging   |front rotater buckets|side rotater buckets|single bucket|tubs|
 Buzzer    |Light|Sound|Vibrate|Display|
+Movements  Rotationaland Transistional Rotational Transistional
+
 
 Concept 1
 
