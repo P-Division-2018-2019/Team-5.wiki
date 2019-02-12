@@ -11,8 +11,8 @@
 ## BLACK BOX
 |Input                            |         Processing             |      Output              |
 |---------------------------------|--------------------------------|--------------------------|                         
-|Electricity                      |                                |    Digging               |                                             |Sand                             |           SYSTEM               |     Lifting              |
-|Signals                          |                                |    Locomotion            |
+|Electricity                      |                                |    Digging               |                                             |Signal                           |           SYSTEM               |     Lifting              |
+|Sand                             |                                |    Locomotion            |
 |                                 |                                | Displacing the material  |
                            
 
