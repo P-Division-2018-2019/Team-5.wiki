@@ -67,6 +67,10 @@ i.It senses the completion of work.
 ii. After completion notifies us.
 
 
+
+[morphological tree review 3.docx](https://github.com/P-Division-2018-2019/Team-5/files/2855989/morphological.tree.review.3.docx)
+
+
 ## Morphological chart
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
