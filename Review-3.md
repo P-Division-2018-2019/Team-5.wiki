@@ -94,10 +94,20 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|||
-|||
-|||
-|||
-|||
+|Portable||
+|Affordable||
+|Rate of digging||
+|Battery life||
+|User Friendly||
 
+
+### PUGH Chart
+
+|Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Portable||||||
+|Affordable||||||
+|Rate of Digging||||||
+|Battery Life|||||||
+|User freindly||||||
 
