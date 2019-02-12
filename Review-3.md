@@ -105,11 +105,11 @@
 
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Portable|7|||||
-|Affordable|6|||||
-|Rate of Digging|8|||||
-|Battery Life|9||||||
-|User friendly|5|||||
+|Portable|7|+|Datum|--|+|
+|Affordable|6|++|Datum|-|--|
+|Rate of Digging|8|+|Datum|++|+|
+|Battery Life|9|++|Datum|-|--|
+|User friendly|5|++|Datum|+|+|
 |+Score||||||
 |-Score||||||
 |Total ||||||
