@@ -1,12 +1,12 @@
 |serial no|Sub System name|
 |---------|---------------|
-|1|                       |
-|2|                       |
-|3|                       |
+|1| Locomotion system     |
+|2| Task planning system  |
+|3| Manipulation system   |
 |4|                       |
 |5|                       |
 
-### For    SUBSYSTEM 1  
+### For    SUBSYSTEM 1-Lo  
                                              
 |Systems              |subsystem 2        |subsystem 3|subsystem 4|subsystem 5|
 |---------------------|-------------------|-----------|-----------|-----------|
