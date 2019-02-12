@@ -119,5 +119,18 @@ The Best Concept Selected is ### Design idea 1
 ### Justifications
 
 |Design idea 1|Objective|Score Given|Justification|
+|-------------|---------|-----------|-------------|
+|1|Portable|||
+||Affordable|||
+||Rate of Digging|||
+||Battery Life|||
+||User Friendly|||
+|------------|----------|-----------|-------------|
+|2|Portable|||
+||Affordable|||
+||Rate of Digging|||
+||Battery Life|||
+||User Friendly|||
+|-----------|-----------|------------|-------------|
 
 
