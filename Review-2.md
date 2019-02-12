@@ -2,7 +2,7 @@
 ### Design an excavation bot for the purpose of digging,which is portable,user friendly with higher rate of digging and longer life of battery.Cost of construction should not exceed 3000/-.Total weight should not exceed 1.5 Kg and lift a weight of 500 g. spikes should not exceed 1 cm in length.It should dig a depth of at most 15 cm.It should contain only 4 wheels.The machine should be accessed by wi-fi or antenna and notify users after working .It must have a battery life around 2 hrs .It should stand by itself.
 
 Principle of Excavator
-
+![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
 
 |input|output|
 |-----|------|
