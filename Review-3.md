@@ -122,14 +122,14 @@ The Best Concept Selected is ### Design idea 1
 |-------------|---------|-----------|-------------|
 |1|Portable|7|light weight,spiked wheels allow them to move in any terrain easily|
 ||Affordable|12||
-||Rate of Digging|8||
+||Rate of Digging|8|with sharp teeth and easy arm movement cpompletes work faster |
 ||Battery Life|18||
-||User Friendly|10||
-|2|Portable|||
-||Affordable|||
-||Rate of Digging|||
-||Battery Life|||
-||User Friendly|||
+||User Friendly|10|It easily interacts with user by remote(wi fi)|
+|2|Portable|0|datum|
+||Affordable|0|datum|
+||Rate of Digging|0|datum|
+||Battery Life|0|datum|
+||User Friendly|0|datum|
 |3|Portable|||
 ||Affordable|||
 ||Rate of Digging|||
