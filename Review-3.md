@@ -90,7 +90,14 @@
 
 
 
-Pugh Chart
+### Pugh Chart
 
+|Objectives|Weightage|
+|----------|---------|
+|||
+|||
+|||
+|||
+|||
 
 
