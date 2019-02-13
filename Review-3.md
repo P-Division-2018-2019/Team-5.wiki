@@ -29,24 +29,24 @@ For Task planning system
                                              
 |Systems              |Locomotion system  |Buzzer system|Interaction system|
 |---------------------|-------------------|------------|-------------------|
-|Energy System        | NO                |        yes |                   |
-|Data Interaction     | Yes               |           |                   |
-|Material Interaction | No                |            |                   |
-|Spatial Interaction  | No                |            |                   |
+|Energy System        | NO                |        No  |     No            |
+|Data Interaction     | Yes               |        Yes |      Yes          |
+|Material Interaction | No                |        No  |         No        |
+|Spatial Interaction  | No                |        No  |         No        |
 
 ### Explanation
 
 
 
 
-### For  SUBSYSTEM 3    
+### For  SUBSYSTEM 3 -Buzzer System   
                                            
-|Systems              |subsystem 1        |subsystem 2|subsystem 4|subsystem 5|
-|---------------------|-------------------|-----------|-----------|-----------|
-|Energy System        |                   |           |           |           |
-|Data Interaction     |                   |           |           |           |
-|Material Interaction |                   |           |           |           |
-|Spatial Interaction  |                   |           |           |           |
+|Systems              |Locomotion System  |Task planning system|Interaction system|
+|---------------------|-------------------|-----------|-----------|
+|Energy System        |        No            |      No     |           |           
+|Data Interaction     |        Yes           |    Yes       |           |           
+|Material Interaction |         No          |      No     |           |           
+|Spatial Interaction  |          No         |       No    |           |           
 
 ### Explanation 
 
