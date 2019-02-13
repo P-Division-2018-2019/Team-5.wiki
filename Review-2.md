@@ -34,6 +34,8 @@ Principle of Excavator
 |5|Loading the container.|
 |6|Buzzer.|
   
+[box.docx](https://github.com/P-Division-2018-2019/Team-5/files/2859177/box.docx)
+[box.docx](https://github.com/P-Division-2018-2019/Team-5/files/2859177/box.docx)
 
 
 ## Sub-Functions
