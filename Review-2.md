@@ -99,7 +99,8 @@ Concept 2  ![img-20190213-wa0005](https://user-images.githubusercontent.com/4695
 
 
 
-Concept 3
+Concept 3 ![img-20190213-wa0007](https://user-images.githubusercontent.com/46957113/52702576-74112980-2fa2-11e9-9477-94a215bf0228.jpg)
+
 
 
 Concept 4  ![img-20190213-wa0006](https://user-images.githubusercontent.com/46957113/52702476-3f04d700-2fa2-11e9-9d35-b8cb69597eb0.jpg)
