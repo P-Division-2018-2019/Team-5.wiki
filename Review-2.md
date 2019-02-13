@@ -91,23 +91,21 @@ ii. After completion notifies us.
 Locomotion|crawler|stud Tyre|rail|spike Tyre|
 Digging   |front rotater buckets|side rotater buckets|single bucket|tubs|
 Buzzer    |Light|Sound|Vibrate|Display|
-Movements  Rotationaland Transistional Rotational Transistional
+Movements | Rotational and Transistional| Rotational |Transistional|
 
 
 Concept 1
 
-![](http://www.botmag.com/wp-content/uploads/2015/05/IMG_3296.jpg)
+
 
 Concept 2
 
-![](https://i.ytimg.com/vi/sX0TLCB8mkg/maxresdefault.jpg)
+
 
 Concept 3
 
-![](https://images.prod.meredith.com/product/169968fc37731f83fc135956bf6d2d0f/1506553292305/l/excavator-style-vehicle-car-toys-kids-transforming-robot-transformation-toys-anime-action-figure-class-toy-great-gifts)
-Concept 4
 
-![](https://blogs.solidworks.com/teacher/wp-content/uploads/sites/3/6a00d83451706569e201538f0a4557970b.jpg)
+Concept 4
 
 
 
