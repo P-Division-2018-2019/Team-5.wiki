@@ -16,12 +16,9 @@ Principle of Excavator
 
 
 ## BLACK BOX
-|Input                            |         Processing             |      Output              |
-|---------------------------------|--------------------------------|--------------------------|                         
-|Electricity                      |                                |    Digging               |                                             |Signal                           |           SYSTEM               |     Lifting              |
-|Sand                             |                                |    Locomotion            |
-| Signals                         |                                | Displacing the material  |
-                           
+
+![bl](https://user-images.githubusercontent.com/46957113/52700448-e7646c80-2f9d-11e9-9fac-42f79a13b9e9.PNG)
+
 
 ### Functions
 
@@ -34,8 +31,8 @@ Principle of Excavator
 |5|Loading the container.|
 |6|Buzzer.|
   
-[box.docx](https://github.com/P-Division-2018-2019/Team-5/files/2859177/box.docx)
-[box.docx](https://github.com/P-Division-2018-2019/Team-5/files/2859177/box.docx)
+
+
 
 
 ## Sub-Functions
@@ -99,7 +96,6 @@ Concept 1
 
 
 Concept 2
-![Uploading IMG-20190213-WA0006.jpg…]()
 
 
 Concept 3
