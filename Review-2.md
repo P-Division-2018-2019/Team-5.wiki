@@ -11,7 +11,6 @@ Principle of Excavator
 |Signals       |Locomotion|
 |              |Displacing the material|
 
-[black_box.docx](https://github.com/P-Division-2018-2019/Team-5/files/2859160/black_box.docx)
 
 
 
