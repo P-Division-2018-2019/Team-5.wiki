@@ -24,9 +24,9 @@ Principle of Excavator
 |serial no.|Functions|
 |----------|---------|
 |1| Motion of the bot in both rotational and transitional(Right,Left,Forward,Backward).|
-|2|Digging of Land by arm movement.|
+|2|Digging of Land |
 |3| Scooping of the material.|
-|4| Transporting.|
+|4| Transporting |
 |5|Loading the container.|
 |6|Buzzer.|
   
@@ -39,19 +39,14 @@ Principle of Excavator
 
 ### 1. Motion of the bot in both rotational and transitional.
 
-i. Receiving the signal
-
-ii. Scanning the signal.
-
+i. receiving  the signal and act accordingly
 ### 2. Digging
 
 i.   Locating the position to dig.
    
 ii.  Bend to reach that position.
 
-iii. Loosen the material with teeth.
-
-iv.  Start digging.
+iii.  Start digging.
 
 ### 3. Scooping the material
 
@@ -64,7 +59,6 @@ ii. Lift the collected materials.
 
 i.   After lifting it should move to the target.
 
-ii.  Detect and sense the position of container.
 
 ### 5. Loading the container
 
@@ -72,9 +66,8 @@ i. Place the material in the container by lowering its arm.
 
 ### 6. Buzzer
 
-i.It senses the completion of work.
 
-ii. After completion notifies us.
+i. After completion notifies us.
 
 
 
