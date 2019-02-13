@@ -98,6 +98,8 @@ Movements | Rotational and Transistional| Rotational |Transistional|
 
 
 Concept 1 ![img-20190213-wa0009](https://user-images.githubusercontent.com/46957113/52703223-ddde0300-2fa3-11e9-8014-da46a0b83317.jpg)
+![20190213_152024](https://user-images.githubusercontent.com/46957113/52704084-cbfd5f80-2fa5-11e9-8b85-7825b8d657c9.jpg)
+
 
 
 
