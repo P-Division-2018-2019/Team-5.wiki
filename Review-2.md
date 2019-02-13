@@ -95,7 +95,8 @@ Concept 1
 
 
 
-Concept 2
+Concept 2  ![img-20190213-wa0005](https://user-images.githubusercontent.com/46957113/52702344-f3eac400-2fa1-11e9-85f3-0aa202fdadff.jpg)
+
 
 
 Concept 3
