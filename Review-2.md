@@ -88,7 +88,7 @@ ii. After completion notifies us.
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-Locomotion|crawler|stud Tyre|rail|spike Tyre|
+Locomotion|crawler|stud Tyre|rubber tyre|spike Tyre|
 Digging   |front rotater buckets|side rotater buckets|single bucket|tubs|
 Buzzer    |Light|Sound|Vibrate|Display|
 Movements | Rotational and Transistional| Rotational |Transistional|
