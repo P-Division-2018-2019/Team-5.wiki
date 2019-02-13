@@ -2,21 +2,22 @@
 |---------|---------------|
 |1| Locomotion system     |
 |2| Task planning system  |
-|3| Manipulation system   |
+|3| Buzzer system         |
 |4| Interaction system    |
 |5|                       |
 
 ### For    SUBSYSTEM 1-Locomotion system  
                                              
-|Systems              |Task planning system|Manipulation system|Interaction system |subsystem 5|
-|---------------------|--------------------|-------------------|-------------------|-----------|
-|Energy Interaction   |                   |           |           |           |
-|Data Interaction     |                   |           |           |           |
-|Material Interaction |                   |           |           |           |
-|Spatial Interaction  |                   |           |           |           |
+|Systems              |Task planning system|Buzzer system      |Interaction system |
+|---------------------|--------------------|-------------------|-------------------|
+|Energy Interaction   |    no             |    no      |     no      |           
+|Data Interaction     |   yes             |    yes       |     yes      |           
+|Material Interaction |     no            |     no      |       no    |           
+|Spatial Interaction  |      no           |      no     |       no    |           
 
 ### Explanation
-
+For Task planning system
+1.as there are different energy producers
 
 
 
