@@ -7,7 +7,7 @@
 |2| Task planning system  |
 |3| Buzzer system         |
 |4| Interaction system    |
-|5|                       |
+
 
 ### For    SUBSYSTEM 1-Locomotion system  
                                              
@@ -44,9 +44,9 @@ For Task planning system
 |Systems              |Locomotion System  |Task planning system|Interaction system|
 |---------------------|-------------------|-----------|-----------|
 |Energy System        |        No            |      No     |           |           
-|Data Interaction     |        Yes           |    Yes       |           |           
-|Material Interaction |         No          |      No     |           |           
-|Spatial Interaction  |          No         |       No    |           |           
+|Data Interaction     |        Yes           |    Yes       |     Yes    |           
+|Material Interaction |         No          |      No     |     No      |           
+|Spatial Interaction  |          No         |       No    |      No     |           
 
 ### Explanation 
 
@@ -55,14 +55,14 @@ For Task planning system
 
 
 
-### For    SUBSYSTEM 4  
+### For    SUBSYSTEM 4-Interaction System  
                     
-|Systems              |subsystem 1        |subsystem 2|subsystem 3|subsystem 5|
-|---------------------|-------------------|-----------|-----------|-----------|
-|Energy System        |                   |           |           |           |
-|Data Interaction     |                   |           |           |           |
-|Material Interaction |                   |           |           |           |
-|Spatial Interaction  |                   |           |           |           |
+|Systems              |Locomotion system  |Task planning system|Buzzer System|
+|---------------------|-------------------|-----------|-----------|
+|Energy System        |                |           |           |           
+|Data Interaction     |        Yes         |           |           |           
+|Material Interaction |                |           |           |           
+|Spatial Interaction  |              |           |           |           
 
 ### Explanation
 
