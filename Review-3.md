@@ -135,13 +135,13 @@ The Best Concept Selected is ### Design idea 1
 ||Battery Life|0|datum|
 ||User Friendly|0|datum|
 |3|Portable|-14|due to more components used,it is heavy and rubber would not support to move in all terrain|
-||Affordable|-6due to more components,it is very expensive |
+||Affordable|-6 due to more components,it is very expensive |
 ||Rate of Digging|+16|It has a very high rate of digging as many buckets are attached|
 ||Battery Life|-9|as there are heavy and more components present,lot of energy is required to do work|
-||User Friendly|5|It is very amicable with userby remote(antenna)|
+||User Friendly|5|It is very amicable with user by remote(antenna)|
 |4|Portable|7|Presence of stud wheels allow them to move in any terrain |
 ||Affordable|-12|The steel buckets used for lifting are costly|
-||Rate of Digging|8|fast as there are many buckets|
+||Rate of Digging|8| works fast as there are many buckets|
 ||Battery Life|-18|due to heavy components frequent supply is required|
 ||User Friendly|5|easy and fast reflexes|
 
