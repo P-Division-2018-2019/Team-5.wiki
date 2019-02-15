@@ -31,9 +31,6 @@ Principle of Excavator
 |6|Buzzer.|
   
 
-![gs](https://user-images.githubusercontent.com/46957113/52700850-e41db080-2f9e-11e9-8176-7a23e1984b68.PNG)
-
-
 
 ## Sub-Functions
 
