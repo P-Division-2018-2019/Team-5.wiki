@@ -30,6 +30,7 @@ Principle of Excavator
 |5|Loading the container.|
 |6|Buzzer.|
   
+![crre](https://user-images.githubusercontent.com/46957113/52834733-4e526480-3109-11e9-9d1e-9eb06b242e9e.PNG)
 
 
 ## Sub-Functions
