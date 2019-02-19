@@ -6,91 +6,166 @@
 |2| Task planning system  |
 |3| Buzzer system         |
 |4| Interaction system    |
+|5| Power transmission    |
 
 
 ### For    SUBSYSTEM 1-Locomotion system  
                                              
-|Systems              |Task planning system|Buzzer system      |Interaction system |
-|---------------------|--------------------|-------------------|-------------------|
-|Energy Interaction   |    no             |    no              |     no            |           
-|Data Interaction     |   yes             |    yes             |     yes           |           
-|Material Interaction |     no            |     no             |       no          |           
-|Spatial Interaction  |      no           |      no            |       no          |            
+|Systems              |Task planning system|Buzzer system      |Interaction system |Power transmission|
+|---------------------|--------------------|-------------------|-------------------|------------------|
+|Energy Interaction   |    no             |    no              |     no            | Yes              |
+|Data Interaction     |   yes             |    yes             |     yes           | Yes              |
+|Material Interaction |     no            |     no             |       no          |  No              | 
+|Spatial Interaction  |      No           |      no            |       no          |  No              |
 
 ### Explanation
 For Task planning system
-1.as there are different energy producers
-
+1.as there are different energy producers there is no energy interactions
+2.the excavator receives the signals for locomotion so data is transmitted 
+3.as there is no material been transmitted,there is no material transmission between locomotion and task planning
+4.there is no interaction between wheels and lifter
+for buzzer system
+1.buzzer helps in notifying the user and locomotion system is for movement so there is no energy interaction
+2.data/signals is been interacted between 
+3.There is no material interaction system between locomotion and buzzer system
+4.as buzzer helps in notifying the user there is no spatial interaction
+for interaction system
+1.there is no energy transmitted between locomotion and signals
+2.signals will be transmitted for locomotion of the excavator so there is data interaction
+3.there is no material transmitted between locomotion and interaction system
+4.the locomotion system and interaction systems are not  connected so there is no spatial interaction
+for Power transmission 
+1.the input power is provided for the excavator for locomotion,hence there is energy interaction
+2.the electricity is passed so there is data interaction
+3.the materials is not interacted so there is no material interaction between power transmission and locomotion system
+4.between power transmission and locomotion system there is no spatial interaction
 
 
 
 ### For   SUBSYSTEM 2 -Task Planning 
                                              
-|Systems              |Locomotion system  |Buzzer system|Interaction system|
-|---------------------|-------------------|------------|-------------------|
-|Energy System        | NO                |        No  |     No            |
-|Data Interaction     | Yes               |        Yes |      Yes          |
-|Material Interaction | No                |        No  |         No        |
-|Spatial Interaction  | No                |        No  |         No        |
+|Systems              |Locomotion system  |Buzzer system|Interaction system|Power transmission|
+|---------------------|-------------------|------------|-------------------|------------------|
+|Energy System        | NO                |        No  |     No            |     Yes          |
+|Data Interaction     | Yes               |        Yes |      Yes          |      No          |
+|Material Interaction | No                |        No  |         No        |      No          |
+|Spatial Interaction  | No                |        No  |         No        |      No          |
 
 ### Explanation
-
-
-
+For Task planning system
+1.as there are different energy producers there is no energy interactions
+2.the excavator receives the signals for locomotion so data is transmitted 
+3.as there is no material been transmitted,there is no material transmission between locomotion and task planning
+4.there is no interaction between wheels and lifter
+for buzzer system
+1.there is no energy flow between digging and buzzer system
+2.when the excavator completes the digging process it notifies the user hence there is data interaction
+3.buzzer and task planning has no material interaction
+4.as buzzer is used to notify user it does not have spatial interaction with interaction system
+for interaction system
+1. there is no energy interaction between signal transmission and tas planning
+2.as the signals are transmitted work is done so data is transmitted
+3. no materials are transmitted so there is no material interaction between task planning and interaction system
+4.there is no spatial interaction as only signals are transmitted for interaction system
+for power transmission
+1.there is energy interaction between power transmission and task planning
+2.no data is transmitted so there is no data interaction between task planning and power transmission
+3.materials are not interacted because power transmission helps in only input power 
+4 power is been supplied for excavator to work so there is no spatial interaction
 
 ### For  SUBSYSTEM 3 -Buzzer System   
                                            
-|Systems              |Locomotion System  |Task planning system|Interaction system|
-|---------------------|-------------------|-----------|-----------|
-|Energy System        |        No            |      No     |           |           
-|Data Interaction     |        Yes           |    Yes       |     Yes    |           
-|Material Interaction |         No          |      No     |     No      |           
-|Spatial Interaction  |          No         |       No    |      No     |           
+|Systems              |Locomotion System  |Task planning system|Interaction system|Power transmission|
+|---------------------|-------------------|--------------------|------------------|------------------|
+|Energy System        |        No         |      No            |     No           |    Yes           |          
+|Data Interaction     |        Yes        |    Yes             |     Yes          |    No            |           
+|Material Interaction |         No        |      No            |     No           |    No            |          
+|Spatial Interaction  |          No       |       No           |      No          |     No                 
 
 ### Explanation 
-
-
-
-
-
+for locomotion system
+1.buzzer helps in notifying the user and locomotion system is for movement so there is no energy interaction
+2.data/signals is been interacted between 
+3.There is no material interaction system between locomotion and buzzer system
+4.as buzzer helps in notifying the user there is no spatial interaction
+for task planning system
+1.there is no energy flow between digging and buzzer system
+2.when the excavator completes the digging process it notifies the user hence there is data interaction
+3.buzzer and task planning has no material interaction
+4.as buzzer is used to notify user it does not have spatial interaction with interaction system
+for interaction system
+1.there is no energy transmitted between interaction system and buzzer system
+2.signals are sent from the buzzer to notify the user so there is data interaction
+3.there is no material interaction between interaction system and buzzer system
+4.interaction system is providing the signals there is no spatial interaction
+for power transmission
+1.Energy is been transmitted so there is energy interaction between power system and buzzer system
+2.data is not transmitted between buzzer and power transmission
+3.material will not interact in buzzer and power transmission
+4.there is no spatial interaction between power transmission and buzzer system 
 
 ### For    SUBSYSTEM 4-Interaction System  
                     
-|Systems              |Locomotion system  |Task planning system|Buzzer System|
-|---------------------|-------------------|-----------|-----------|
-|Energy System        |                |           |           |           
-|Data Interaction     |        Yes         |           |           |           
-|Material Interaction |                |           |           |           
-|Spatial Interaction  |              |           |           |           
+|Systems              |Locomotion system  |Task planning system|Buzzer System|power transmission|
+|---------------------|-------------------|--------------------|-------------|------------------|
+|Energy System        |        No         |         No         |      NO     |        No        |          
+|Data Interaction     |        Yes        |        Yes         |     Yes     |       No         |
+|Material Interaction |        No         |         No         |      No     |           No     |
+|Spatial Interaction  |        No         |         No         |      No     |          No      | 
 
 ### Explanation
+for locomotion system
+1.there is no energy transmitted between locomotion and signals
+2.signals will be transmitted for locomotion of the excavator so there is data interaction
+3.there is no material transmitted between locomotion and interaction system
+4.the locomotion system and interaction systems are not  connected so there is no spatial interaction
+for interaction system
+1. there is no energy interaction between signal transmission and tas planning
+2.as the signals are transmitted work is done so data is transmitted
+3. no materials are transmitted so there is no material interaction between task planning and interaction system
+4.there is no spatial interaction as only signals are transmitted for interaction system
+for interaction system
+1.there is no energy transmitted between interaction system and buzzer system
+2.signals are sent from the buzzer to notify the user so there is data interaction
+3.there is no material interaction between interaction system and buzzer system
+4.interaction system is providing the signals there is no spatial interaction
+for power transmission
+1.energy is not transmitted between between power transmission system and interaction system
+2.data is also not interacted
+3 as materials do not take part there is no material interaction
+4.Power  transmission is gives input power and signals are sent by interaction system so there is no spatial interaction
 
 
-
-
-
-### For     SUBSYSTEM 5 
+### For power transmission
    
-|Systems              |subsystem 1        |subsystem 2|subsystem 3|subsystem 4|
-|---------------------|-------------------|-----------|-----------|-----------|
-|Energy System        |                   |           |           |           |
-|Data Interaction     |                   |           |           |           |
-|Material Interaction |                   |           |           |           |
-|Spatial Interaction  |                   |           |           |           |
+|Systems              |  Locomotion system|Task planning system|Buzzer System|interaction system|
+|---------------------|-------------------|-----------------------|-----------|-----------------|
+|Energy System        |        Yes        |         Yes           | Yes       |         No      |
+|Data Interaction     |        Yes        |          No           |       No  |         No      |
+|Material Interaction |         No        |          No           |    No     |         No      |
+|Spatial Interaction  |         No        |           No          |    No     |         No      |
 
 ### Explanation
-
-
-
-
-
-
-
-
-
-
-
-
+for locomotion system
+1.the input power is provided for the excavator for locomotion,hence there is energy interaction
+2.the electricity is passed so there is data interaction
+3.the materials is not interacted so there is no material interaction between power transmission and locomotion system
+4.between power transmission and locomotion system there is no spatial interaction
+for task planning system
+1.there is energy interaction between power transmission and task planning
+2.no data is transmitted so there is no data interaction between task planning and power transmission
+3.materials are not interacted because power transmission helps in only input power 
+4 power is been supplied for excavator to work so there is no spatial interaction
+for buzzer system
+1.Energy is been transmitted so there is energy interaction between power system and buzzer system
+2.data is not transmitted between buzzer and power transmission
+3.material will not interact in buzzer and power transmission
+4.there is no spatial interaction between power transmission and buzzer system 
+for interaction system
+1.energy is not transmitted between between power transmission system and interaction system
+2.data is also not interacted
+3 as materials do not take part there is no material interaction
+4.Power  transmission is gives input power and signals are sent by interaction system so there is no spatial interaction
 
 
 ### Pugh Chart
