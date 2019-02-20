@@ -263,10 +263,13 @@ for Power transmission.
 4.There is no spatial interaction between power transmission and buzzer system.
 
 ### for interaction system
-1.energy is not transmitted between between power transmission system and interaction system
-2.data is also not interacted
-3 as materials do not take part there is no material interaction
-4.Power  transmission is gives input power and signals are sent by interaction system so there is no spatial interaction
+1.Energy is not transmitted between between power transmission system and interaction system.
+
+2.Data is also not interacted.
+
+3 As materials do not take part there is no material interaction.
+
+4.Power  transmission is gives input power and signals are sent by interaction system so there is no spatial interaction.
 
 
 ### Pugh Chart
@@ -310,7 +313,7 @@ The Best Concept Selected is ### Design idea 1
 ||Battery Life|0|datum|
 ||User Friendly|0|datum|
 |3|Portable|-14|due to more components used,it is heavy and rubber would not support to move in all terrain|
-||Affordable|-6 due to more components,it is very expensive |
+||Affordable|-6 |due to more components,it is very expensive |
 ||Rate of Digging|+16|It has a very high rate of digging as many buckets are attached|
 ||Battery Life|-9|as there are heavy and more components present,lot of energy is required to do work|
 ||User Friendly|5|It is very amicable with user by remote(antenna)|
