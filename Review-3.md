@@ -300,9 +300,9 @@ The Best Concept Selected is ### Design idea 1
 |Design idea 1|Objective|Score Given|Justification|
 |-------------|---------|-----------|-------------|
 |1|Portable|7|light weight,spiked wheels allow them to move in any terrain easily|
-||Affordable|12||
-||Rate of Digging|8|with sharp teeth and easy arm movement cpompletes work faster |
-||Battery Life|18||
+||Affordable|12|Due to its low cost components,it is comparatively cheaper than others |
+||Rate of Digging|8|with sharp teeth and easy link movement completes work faster |
+||Battery Life|18|extends for larger period of time|
 ||User Friendly|10|It easily interacts with user by remote(wi fi)|
 |2|Portable|0|datum|
 ||Affordable|0|datum|
