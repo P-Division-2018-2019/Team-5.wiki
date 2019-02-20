@@ -274,7 +274,7 @@ for Power transmission.
 
 ### Pugh Chart
 
-|Objectives|Weightage|
+|Objectives|Weight-age|
 |----------|---------|
 |Portable|7|
 |Affordable|6|
@@ -296,7 +296,8 @@ for Power transmission.
 |-Score||0|0|-29|-30|
 |Total ||55|0|-8|-10|
 
-The Best Concept Selected is ### Design idea 1
+The Best Concept Selected is
+ ###  Design idea 1
 
 ### Justifications
 
