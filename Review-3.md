@@ -141,7 +141,8 @@ for Power transmission.
 
 4.As buzzer is used to notify user it does not have spatial interaction with interaction system.
 
-for interaction system
+---------------------------------------------------------------------------------------------------------------------
+### for interaction system
 
 1.There is no energy transmitted between interaction system and buzzer system.
 
@@ -182,7 +183,8 @@ for interaction system
 
 4.The locomotion system and interaction systems are not  connected so there is no spatial interaction.
 
-for interaction system
+------------------------------------------------------------------------------------------------------------------------
+### for interaction system
 
 1. There is no energy interaction between signal transmission and tasK planning.
 
@@ -192,7 +194,8 @@ for interaction system
 
 4.There is no spatial interaction as only signals are transmitted for interaction system.
 
-for interaction system
+--------------------------------------------------------------------------------------------------------------------------
+### for interaction system
 
 1.There is no energy transmitted between interaction system and buzzer system.
 
@@ -202,7 +205,8 @@ for interaction system
 
 4.Interaction system is providing the signals there is no spatial interaction.
 
-for power transmission
+------------------------------------------------------------------------------------------------------------------------
+### for power transmission
 
 1.Energy is not transmitted between between power transmission system and interaction system.
 
@@ -226,12 +230,16 @@ for power transmission
 
 ## Explanation
 ### for locomotion system
-1.The input power is provided for the excavator for locomotion,hence there is energy interaction
-2.the electricity is passed so there is data interaction
-3.the materials is not interacted so there is no material interaction between power transmission and locomotion system
-4.between power transmission and locomotion system there is no spatial interaction
+1.The input power is provided for the excavator for locomotion,hence there is energy interaction.
 
-for task planning system
+2.The electricity is passed so there is data interaction.
+
+3.The materials is not interacted so there is no material interaction between power transmission and locomotion system.
+
+4.Between power transmission and locomotion system there is no spatial interaction.
+
+-----------------------------------------------------------------------------------------------------------------------
+### for task planning system
 
 1.there is energy interaction between power transmission and task planning
 2.no data is transmitted so there is no data interaction between task planning and power transmission
