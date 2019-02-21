@@ -20,7 +20,7 @@
 
 ## Explanation
 ### For Task planning system
-1.
+1.There is no energy been transmitted between locomotion system and task planning system.
 
 2.The excavator receives the signals after locomotion and then start performing its task so data/signal  is transmitted. 
 
@@ -74,7 +74,7 @@
 
 ## Explanation
 ### For Task planning system
-1.
+1.There is no energy been transmitted between task planning system and locomotion system
 
 2.The excavator receives the signals for locomotion so data is transmitted.
 
@@ -97,11 +97,11 @@
 ### for interaction system
 1. There is no  energy interaction between signal transmission and task planning.
 
-2. As the signals are transmitted work is done so data is transmitted.
+2. As the signals are transmitted after completion of work,so data is transmitted.
 
 3.The signals are transmitted as an input,by receiving the signals links responds by completing the tasks.
 
-4. There is no spatial interaction as only signals are transmitted for interaction system for power transmission.
+4. There is no spatial interaction as only signals are transmitted interaction system for power transmission.
 
 --------------------------------------------------------------------------------------------------------------------------
 ### for  power transmission
