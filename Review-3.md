@@ -198,7 +198,7 @@
 4.There is no spatial interaction as only signals are transmitted for interaction system.
 
 --------------------------------------------------------------------------------------------------------------------------
-### for interaction system
+### for Notification system
 
 1.There is no energy transmitted between interaction system and buzzer system.
 
