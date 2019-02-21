@@ -4,14 +4,14 @@
 |---------|---------------|
 |1| Locomotion system     |
 |2| Task planning system  |
-|3| Buzzer system         |
+|3| notification system          |
 |4| Interaction system    |
 |5| Power transmission    |
 
 
 ### For    SUBSYSTEM 1-Locomotion system  
                                              
-|Systems              |Task planning system|Buzzer system      |Interaction system |Power transmission|
+|Systems              |Task planning system|notification system      |Interaction system |Power transmission|
 |---------------------|--------------------|-------------------|-------------------|------------------|
 |Energy Interaction   |    no             |    no              |     no            | Yes              |
 |Data Interaction     |   yes             |    yes             |     yes           | Yes              |
@@ -65,7 +65,7 @@
 
 ### For   SUBSYSTEM 2 -Task Planning 
                                              
-|Systems              |Locomotion system  |Buzzer system|Interaction system|Power transmission|
+|Systems              |Locomotion system  |notification system|Interaction system|Power transmission|
 |---------------------|-------------------|------------|-------------------|------------------|
 |Energy System        | NO                |        No  |     No            |     Yes          |
 |Data Interaction     | Yes               |        Yes |      Yes          |      No          |
@@ -84,7 +84,7 @@
 
 -----------------------------------------------------------------------------------------------------------------------
 
-### for buzzer system
+### for notification system
 1.There is no energy flow between digging and buzzer system.
 
 2.When the excavator completes the digging process it notifies the user hence there is data interaction.
@@ -114,7 +114,7 @@
 4 Power is been supplied for excavator to work so there is no spatial interaction.
 
 -------------------------------------------------------------------------------------------------------------------------
-### For  SUBSYSTEM 3 -Buzzer System   
+### For  SUBSYSTEM 3 -notification System   
                                            
 |Systems              |Locomotion System  |Task planning system|Interaction system|Power transmission|
 |---------------------|-------------------|--------------------|------------------|------------------|
@@ -168,7 +168,7 @@
 
 ### For    SUBSYSTEM 4-Interaction System  
                     
-|Systems              |Locomotion system  |Task planning system|Buzzer System|power transmission|
+|Systems              |Locomotion system  |Task planning system|notification System|power transmission|
 |---------------------|-------------------|--------------------|-------------|------------------|
 |Energy System        |        No         |         No         |      NO     |        No        |          
 |Data Interaction     |        Yes        |        Yes         |     Yes     |       No         |
@@ -223,7 +223,7 @@
 
 ### For power transmission
    
-|Systems              |  Locomotion system|Task planning system|Buzzer System|interaction system|
+|Systems              |  Locomotion system|Task planning system|notification System|interaction system|
 |---------------------|-------------------|-----------------------|-----------|-----------------|
 |Energy System        |        Yes        |         Yes           | Yes       |         No      |
 |Data Interaction     |        Yes        |          No           |       No  |         No      |
@@ -253,7 +253,7 @@
 
 -----------------------------------------------------------------------------------------------------------------------------
 
-### for buzzer system
+### for notification system
 
 1.Energy is been transmitted so there is energy interaction between power system and buzzer system.
 
@@ -286,7 +286,7 @@
 
 ### PUGH Chart
 
-|Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
+|Objectives| Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |Portable|7|+|Datum|--|+|
 |Affordable|6|++|Datum|-|--|
