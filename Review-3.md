@@ -4,13 +4,13 @@
 |---------|---------------|
 |1| Locomotion system     |
 |2| Task planning system  |
-|3| Notification system          |
+|3| Notification system   |
 |4| Interaction system    |
 |5| Power transmission    |
 
 
-### For    SUBSYSTEM 1-Locomotion system  
-                                             
+### For    SUBSYSTEM 1-Locomotion system - There are 2 locomotion in it,1st going to the target,2nd going to the container for dumping.
+                                                                                                 
 |Systems              |Task planning system|Notification system|Interaction system |Power transmission|
 |---------------------|--------------------|-------------------|-------------------|------------------|
 |Energy Interaction   |    no             |    no              |     no            | No             |
