@@ -279,8 +279,8 @@
 |----------|---------|
 |Portable|7|
 |Affordable|6|
-|Rate of digging|8|
-|Battery life|9|
+|Rate of digging|9|
+|Battery life|8|
 |User Friendly|5|
 
 
@@ -290,8 +290,8 @@
 |----------|---------|-------------|-------------|-------------|-------------|
 |Portable|7|+|Datum|--|+|
 |Affordable|6|++|Datum|-|--|
-|Rate of Digging|8|+|Datum|++|+|
-|Battery Life|9|++|Datum|-|--|
+|Rate of Digging|9|+|Datum|++|+|
+|Battery Life|8|++|Datum|-|--|
 |User friendly|5|++|Datum|+|+|
 |+Score||55|0|21|20|
 |-Score||0|0|-29|-30|
@@ -306,8 +306,8 @@ The Best Concept Selected is
 |-------------|---------|-----------|-------------|
 |1|Portable|7|light weight,spiked wheels allow them to move in any terrain easily|
 ||Affordable|12|Due to its low cost components,it is comparatively cheaper than others |
-||Rate of Digging|8|with sharp teeth and easy link movement completes work faster |
-||Battery Life|18|extends for larger period of time|
+||Rate of Digging|9|with sharp teeth and easy link movement completes work faster |
+||Battery Life|16|extends for larger period of time|
 ||User Friendly|10|It easily interacts with user by remote(wi fi)|
 |2|Portable|0|datum|
 ||Affordable|0|datum|
@@ -316,13 +316,13 @@ The Best Concept Selected is
 ||User Friendly|0|datum|
 |3|Portable|-14|due to more components used,it is heavy and rubber would not support to move in all terrain|
 ||Affordable|-6 |due to more components,it is very expensive |
-||Rate of Digging|+16|It has a very high rate of digging as many buckets are attached|
-||Battery Life|-9|as there are heavy and more components present,lot of energy is required to do work|
+||Rate of Digging|+18|It has a very high rate of digging as many buckets are attached|
+||Battery Life|-8|as there are heavy and more components present,lot of energy is required to do work|
 ||User Friendly|5|It is very amicable with user by remote(antenna)|
 |4|Portable|7|Presence of stud wheels allow them to move in any terrain |
 ||Affordable|-12|The steel buckets used for lifting are costly|
-||Rate of Digging|8| works fast as there are many buckets|
-||Battery Life|-18|due to heavy components frequent supply is required|
+||Rate of Digging|9| works fast as there are many buckets|
+||Battery Life|-16|due to heavy components frequent supply is required|
 ||User Friendly|5|easy and fast reflexes|
 
 
