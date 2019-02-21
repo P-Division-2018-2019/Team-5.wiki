@@ -56,9 +56,9 @@
 
 2.The electricity is passed so there is data interaction.
 
-3.The materials is not interacted so there is no material interaction between power transmission and locomotion system.
+3.The materials are not interacted so there is no material interaction between power transmission and locomotion system.
 
-4.Between power transmission and locomotion system there is no spatial interaction.
+4.Between power transmission and locomotion system ,there is no spatial interaction.
 
 -------------------------------------------------------------------------------------------------------------
 
@@ -91,17 +91,17 @@
 
 3.Buzzer and task planning has no material interaction.
 
-4.As buzzer is used to notify user it does not have spatial interaction with interaction system for buzzer system.
+4.As buzzer is used to notify user ,it does not have spatial interaction with interaction system for buzzer system.
 
 ------------------------------------------------------------------------------------------------------------------
 ### for interaction system
-1. There is no  energy interaction between signal transmission and task planning.
+1. There is no  energy interaction between signal transmission and task planning system.
 
 2. As the signals are transmitted after completion of work,so data is transmitted.
 
-3.The signals are transmitted as an input,by receiving the signals links responds by completing the tasks.
+3.The signals are transmitted as an input,by receiving the signals ,links responds by peforming the tasks.
 
-4. There is no spatial interaction as only signals are transmitted interaction system for power transmission.
+4. There is no spatial interaction as only signals are transmitted to interaction system and power transmission system.
 
 --------------------------------------------------------------------------------------------------------------------------
 ### for  power transmission
@@ -141,7 +141,7 @@
 
 3.Buzzer and task planning has no material interaction.
 
-4.As buzzer is used to notify user it does not have spatial interaction with interaction system.
+4.As buzzer is used to notify user, it does not have spatial interaction with interaction system and task planning system.
 
 ---------------------------------------------------------------------------------------------------------------------
 ### for interaction system
