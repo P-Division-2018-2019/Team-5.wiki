@@ -148,7 +148,7 @@
 
 1.There is no energy transmitted between interaction system and buzzer system.
 
-2.Signals are sent from the buzzer to notify the user so there is data interaction.
+2.as Signals are sent,there will be  buzzer to notify the user .therefore there is data interaction.
 
 3.There is no material interaction between interaction system and buzzer system.
 
@@ -156,7 +156,7 @@
 
 --------------------------------------------------------------------------------------------------------------------
  ### for power transmission
-1.Energy is been transmitted so there is energy interaction between power system and buzzer system.
+1.Energy is been transmitted, so there is energy interaction between power system and buzzer system.
 
 2.Data is not transmitted between buzzer and power transmission.
 
@@ -188,11 +188,11 @@
 ------------------------------------------------------------------------------------------------------------------------
 ### for task planning system
 
-1. There is no energy interaction between signal transmission and tasK planning.
+1. There is no energy interaction between signal transmission and task planning.
 
-2.As the signals are transmitted work is done so data is transmitted.
+2.As the signals are transmitted, work is done .so data interaction is present. 
 
-3. The signals are transmitted as an input,by receiving the signals links responds by completing the tasks.
+3. The signals are transmitted as an input by arduino ,by receiving the signals links responds by completing the tasks.
 
 4.There is no spatial interaction as only signals are transmitted for interaction system.
 
@@ -201,7 +201,7 @@
 
 1.There is no energy transmitted between interaction system and buzzer system.
 
-2.Signals are sent from the buzzer to notify the user so there is data interaction.
+2.there is a buzzer which receives signals and notify user the completion of work. so there is data interaction.
 
 3.There is no material interaction between interaction system and buzzer system.
 
