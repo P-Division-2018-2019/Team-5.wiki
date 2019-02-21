@@ -20,13 +20,13 @@
 
 ## Explanation
 ### For Task planning system
-1.As there are different energy producers there is no energy interactions.
+1.
 
 2.The excavator receives the signals after locomotion and then start performing its task so data/signal  is transmitted. 
 
 3.As there is no material been transmitted,there is no material transmission between locomotion and task planning.
 
-4.There is no interaction between wheels and links.
+4.There is no spatial interaction between wheels and links.
 
 ---------------------------------------------------------------------------------------------------------------------
 
@@ -36,7 +36,7 @@
 
 3.There is no material interaction system between locomotion and buzzer system.
 
-4.As buzzer helps in notifying the user there is no spatial interactionfor interaction system.
+4.As buzzer helps in notifying the user there is no spatial interaction between interaction system and locomotion system.
 
 ------------------------------------------------------------------------------------------------------------------------
 
@@ -47,7 +47,8 @@
 3.There is no material transmitted between locomotion and interaction system.
 
 4.The locomotion system and interaction systems are not  connected so there is no spatial interaction
-for Power transmission.
+
+### for Power transmission.
 
 --------------------------------------------------------------------------------------------------------------------
 
@@ -73,13 +74,13 @@ for Power transmission.
 
 ## Explanation
 ### For Task planning system
-1.As there are different energy producers there is no energy interactions.
+1.
 
 2.The excavator receives the signals for locomotion so data is transmitted.
 
-3.As there is no material been transmitted,there is no material transmission between locomotion and task planning.
+3.As there is no material been transmitted,there is no material interaction between locomotion and task planning.
 
-4.There is no interaction between wheels and lifter.
+4.There is no interaction between wheels and links.
 
 -----------------------------------------------------------------------------------------------------------------------
 
@@ -90,7 +91,7 @@ for Power transmission.
 
 3.Buzzer and task planning has no material interaction.
 
-4.As buzzer is used to notify user it does not have spatial interaction with interaction system for interaction system.
+4.As buzzer is used to notify user it does not have spatial interaction with interaction system for buzzer system.
 
 ------------------------------------------------------------------------------------------------------------------
 ### for interaction system
