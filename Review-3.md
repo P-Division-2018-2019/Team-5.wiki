@@ -9,7 +9,6 @@
 |5| Power transmission    |
 
 
-![screenshot 6](https://user-images.githubusercontent.com/46958543/53490234-35f32a00-3ab9-11e9-8ad7-c0e108a4828f.png)
 
 
 ### For    SUBSYSTEM 1-Locomotion system - There are 2 locomotion in it,1st going to the target,2nd going to the container for dumping.
