@@ -1,11 +1,11 @@
 
 
-|serial no|Sub System name|
-|---------|---------------|
-|1| Locomotion system     |
-|2| Task planning system  |
-|3| Notification system   |
-|4| Interaction system    |
+|serial no|Sub System name|Cluster of Sub functions 
+|---------|---------------|------------------------
+|1| Locomotion system     |Should move towards the container to dump
+|2| Task planning system  |Recieve the signal-Move to the located position for digging-Act accordingly by digging and lifting the materials
+|3| Notification system   |Notify after the work is done
+|4| Interaction system    |Should prouduce the signals which are understandable by components of excavator
 |5| Power transmission    |
 
 
