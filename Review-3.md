@@ -335,4 +335,5 @@ The Best Concept Selected is
 ||Battery Life|-16|due to heavy components frequent supply is required|
 ||User Friendly|5|easy and fast reflexes|
 
+![ex](https://user-images.githubusercontent.com/46958543/53549310-e9136000-3b59-11e9-9ef3-eea2e3fa9ef7.PNG)
 
