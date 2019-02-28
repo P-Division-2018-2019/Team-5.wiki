@@ -290,6 +290,9 @@
 |Battery life|8|
 |User Friendly|5|
 
+![ch](https://user-images.githubusercontent.com/46958543/53549229-b1a4b380-3b59-11e9-8c72-00cd0064f5d1.PNG)
+
+
 
 ### PUGH Chart
 
