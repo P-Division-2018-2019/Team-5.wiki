@@ -280,6 +280,7 @@
 ![morpho](https://user-images.githubusercontent.com/46952663/52703732-0a464f00-2fa5-11e9-8efc-51a415f25b33.PNG)
 
 
+
 ### Pugh Chart
 
 |Objectives|Weight-age|
@@ -336,4 +337,5 @@ The Best Concept Selected is
 ||User Friendly|5|easy and fast reflexes|
 
 ![ex](https://user-images.githubusercontent.com/46958543/53549310-e9136000-3b59-11e9-9ef3-eea2e3fa9ef7.PNG)
+![img-20190213-wa0003](https://user-images.githubusercontent.com/46958543/53549661-c46bb800-3b5a-11e9-932d-5b25be7d946f.jpg)
 
