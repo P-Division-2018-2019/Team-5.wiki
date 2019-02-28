@@ -337,5 +337,6 @@ The Best Concept Selected is
 ||User Friendly|5|easy and fast reflexes|
 
 ![ex](https://user-images.githubusercontent.com/46958543/53549310-e9136000-3b59-11e9-9ef3-eea2e3fa9ef7.PNG)
-![img-20190213-wa0003](https://user-images.githubusercontent.com/46958543/53549661-c46bb800-3b5a-11e9-932d-5b25be7d946f.jpg)
+![20190228_131042](https://user-images.githubusercontent.com/46958543/53549927-8a4ee600-3b5b-11e9-9ca6-785adb55c55e.jpg)
+
 
