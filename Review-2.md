@@ -88,7 +88,10 @@ Buzzer    |Light|Sound|Vibrate|Display|
 Movements | Rotational and Transistional| Rotational |Transistional|
 
 
-Concept 1
+Concept 1![ex](https://user-images.githubusercontent.com/46958543/53549310-e9136000-3b59-11e9-9ef3-eea2e3fa9ef7.PNG)
+![20190228_131042](https://user-images.githubusercontent.com/46958543/53549927-8a4ee600-3b5b-11e9-9ca6-785adb55c55e.jpg)
+
+
 ![20190213_152024](https://user-images.githubusercontent.com/46957113/52704084-cbfd5f80-2fa5-11e9-8b85-7825b8d657c9.jpg)
 
 
