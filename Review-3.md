@@ -274,12 +274,7 @@
 
 3 As materials do not take part there is no material interaction.
 
-4.Power  transmission is gives input power and signals are sent by interaction system so there is no spatial interaction.
-
-
-![morpho](https://user-images.githubusercontent.com/46952663/52703732-0a464f00-2fa5-11e9-8efc-51a415f25b33.PNG)
-
-
+4.Power  transmission is gives input power and signals are sent by interaction system so there is no spatial interaction
 
 ### Pugh Chart
 
