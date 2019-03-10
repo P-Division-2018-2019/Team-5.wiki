@@ -29,10 +29,12 @@
 |bread board|  8.2*5.2* 1 cm|1|
 |LED|-|3.5 * 0.8 cm| 1|
 
-
+# locomotion system
 ![lo1](https://user-images.githubusercontent.com/46958543/54088624-05976f80-4386-11e9-8cc3-370b09f9d624.PNG)
+# task planning system
 ![task](https://user-images.githubusercontent.com/46958543/54088625-05976f80-4386-11e9-8bbd-1e20891c3b76.PNG)
 ![noify](https://user-images.githubusercontent.com/46958543/54088626-06300600-4386-11e9-9009-16c3ac2fc7d7.PNG)
+# interaction system
 ![int4](https://user-images.githubusercontent.com/46958543/54088627-06300600-4386-11e9-81aa-ac509c301c0a.PNG)
 
 
