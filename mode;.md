@@ -1,6 +1,6 @@
        # locomotion system
- |   bill of materials| material| dimension| quantity|
- |--------------------|---------|----------|---------|
+ |    part   name | material with which part is made up of | dimension| quantity|
+ |----------------|----------------------------------------|----------|---------|
  |wheels|-|6.5cm * 3cm|4|
 |dc motors|-|4 cm(diameter)  * 7 cm length     |2|
 |bases | acrylic sheet|1st and 2nd-base 19 cm*14 cm*0.2 cm| 3|
@@ -12,8 +12,8 @@
 | male to female jumper wires |-|21.5*0.2 cm|4|   
 |female to male jumper wires |-| 21 cm* 0.2 cm|4|
 # 2.task planning 
- |   bill of materials| material| dimension| quantity|
- |--------------------|---------|----------|---------|
+ |    part   name | material with which part is made up of | dimension| quantity|
+ |----------------|----------------------------------------|----------|---------|
  |links|acrylic sheets| 12*2.5*0.2 cm|3|
  |bucket|plastic|4*4*4 cm|1|
  |  dc motor| -||2|
@@ -21,8 +21,8 @@
 |screw | hollow  steel rod | 12 cm|2|
 
 ### 3.notification system
-|   bill of materials| material| dimension| quantity|
-|--------------------|---------|----------|---------|
+|    part   name | material with which part is made up of | dimension| quantity|
+ |----------------|----------------------------------------|----------|---------|
 | IR sensor |-|3 cm * 1.4 * 0.5 cm    |1|
 |resistor| -| 5.8 cm|1|
 | arduino mega 2560| -|10*5.3*1 cm| |1|
