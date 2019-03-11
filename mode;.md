@@ -23,7 +23,7 @@
 ### 3.notification system
 |    part   name | material with which part is made up of | dimension| quantity|
 |----------------|----------------------------------------|----------|---------|
-| IR sensor |-|3 cm * 1.4 * 0.5 cm    |1|
+|  sensor |-|3     |1|
 |resistor| -| 5.8 cm|1|
 | arduino mega 2560| -|10*5.3*1 cm| |1|
 |bread board|  8.2*5.2* 1 cm|1|
