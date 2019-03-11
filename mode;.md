@@ -5,7 +5,7 @@
 |dc motors|-|4 cm(diameter)  * 7 cm length     |2|
 |bases | acrylic sheet|1st and 2nd-base 19 cm*14 cm*0.2 cm| 3|
 |      |              |3rd-base 19 cm*25 cm|         |
-|high rpm servo|-| 4.8 cm*  4.4 cm* 4 cm|1|
+|high rpm servo|-| 4.8 cm*  4.4 cm* 4 cm|1||
 |2-channel relay|-|5* 4 *1.5 cm | 1|
 |adapter| -| |1|
 |bread board|  8.2*5.2*1 cm|1|
