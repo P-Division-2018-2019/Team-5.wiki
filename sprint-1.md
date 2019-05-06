@@ -1,4 +1,4 @@
-Locomotion system
+### Locomotion system
 ![locomo](https://user-images.githubusercontent.com/46952663/57211970-cb51f380-6fff-11e9-8fee-e87911b352e9.PNG)
 
 # BOM
