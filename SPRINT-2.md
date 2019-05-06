@@ -1,7 +1,6 @@
+Task planning 
 
-
-
-
+![with links](https://user-images.githubusercontent.com/46952663/57212321-f5f07c00-7000-11e9-9705-a2fa625206c7.PNG)
 
 # BOM
 ---------------------------------------------------------------------------------
