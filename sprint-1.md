@@ -17,6 +17,8 @@
  |4|            |  Wheels|               8cm|
  |5|              DC Motor  |            4(30 rpm)|
 
+
+
 #PROGRAM OF LOCOMOTION SUBSYSTEM 
 
  #include<Servo.h>
