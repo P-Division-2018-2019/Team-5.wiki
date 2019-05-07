@@ -124,4 +124,6 @@ digitalWrite(CCW2,LOW);
 
 }
 
+![](https://user-images.githubusercontent.com/46957113/57318989-29bec500-7119-11e9-925f-27128786d829.jpg)
+
    
