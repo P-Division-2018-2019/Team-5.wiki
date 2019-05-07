@@ -5,7 +5,7 @@
 ### Circuit
 ![locomotion circuit](https://user-images.githubusercontent.com/46957113/57276362-f8b1a680-70be-11e9-8c39-2f911c43df9a.PNG)
 
-![]([locomotion system fw.docx](https://github.com/P-Division-2018-2019/Team-5/files/3152226/locomotion.system.fw.docx))
+![]((https://github.com/P-Division-2018-2019/Team-5/files/3152237/locomotion.system.fw.docx))
 
 
 # BOM
