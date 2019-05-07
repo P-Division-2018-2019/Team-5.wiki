@@ -17,11 +17,18 @@
  |4|            |  Wheels|               8cm|
  |5|              DC Motor  |            4(30 rpm)|
 
-  #include<Servo.h>
+ 
+
+ #include<Servo.h>
+
 Servo servo3;
+
 Servo servo4;
+
 int i=0,j=0;
+
 int  CW1=6;
+
 int CCW1=7;
 int CW2=8;
 int CCW2=9;
