@@ -15,13 +15,13 @@
 |----------|------------------------|--------------------------|
  |    1     |    L-Clamps(MOTOR)     | 4| 
   |     2 |    Screws and Bolts   |  25mm(10)|
- |3|              Chasis    |           28*17|
- |4|            |  Wheels|               8cm|
- |5|              DC Motor  |            4(30 rpm)|
-   |6|      | 2 channel relay     |          2
-   |7|      | male to male wires   |          8
-   |8|     |  single stranded wires| 
-   |9|   |  multi stranded wires|
+ |3|             Chasis    |           28*17|
+ |4           |  Wheels|               8cm|
+ |5 |            DC Motor  |            4(30 rpm)|
+   |6     | 2 channel relay     |          2
+   |7      | male to male wires   |          8
+   |8     |  single stranded wires| 
+   |9   |  multi stranded wires|
 
 
 
