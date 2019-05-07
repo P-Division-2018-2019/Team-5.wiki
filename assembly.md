@@ -40,3 +40,7 @@
 ![BOM1](https://user-images.githubusercontent.com/46952663/57324904-84125280-7126-11e9-917b-c57a45e776b0.PNG)
 
 
+![BOM2](https://user-images.githubusercontent.com/46952663/57325279-524dbb80-7127-11e9-9b1e-8b66df266f8c.PNG)
+
+
+
