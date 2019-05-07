@@ -15,3 +15,77 @@ SPRINT NO   NAME OF THE CONSUMABLE SPECIFICATION AND QUANTITY
      2      ACRYLIC SHEET              
             SERVO MOTOR            1
             SCREWS AND BOLTS       4
+
+
+else if(data=='f')
+
+  {
+for (pos = 100; pos >= 0; pos=pos-1) 
+
+    {
+      servo1.write(pos);   
+           
+    delay(1);  
+                     
+  
+  }
+  }
+
+  
+  else if(data=='g')
+
+{
+    for (pos = 0; pos <= 100; pos=pos+1)
+  
+   { 
+    servo1.write(pos); 
+             
+    delay(1);   
+                    
+  }
+  
+  }
+  
+  else if(data=='h')
+
+  {
+  servo1.detach();
+
+}  
+  
+  
+ else if(data=='i')
+
+  {
+  for (pos = 0; pos <= 180; pos=pos+1) 
+ 
+   { 
+    servo2.write(pos);  
+            
+    delay(1);    
+                   
+  }
+  }
+
+  
+  else if(data=='j')
+{
+  for (pos = 180; pos >= 0; pos=pos-1)  
+
+    {
+      servo2.write(pos); 
+             
+    delay(1);
+                       
+  
+  }
+  }
+  else if(data=='k')
+
+  {
+  servo2.detach();
+
+}
+ } 
+
+
