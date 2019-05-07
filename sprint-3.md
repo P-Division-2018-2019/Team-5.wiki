@@ -1,4 +1,19 @@
 # subsystem of digging
+
+Building phase:-  
+for this subsystem we used one servo motor for link and another servo motor for bucket,jumper wires,arduino,metal sheet
+Fabrication plan:-
+acrelin sheet is cut in the form of link with (18*4) area and required holes is made to place  the servo motors in required position. Metal sheet is molded into a form of bucket which digs and lifts the mud . L-clamps,nuts and bolts are used to fix the servo motors
+Interaction aspects:-
+
+
+Testing phase:-Initially we tested the working of servo motor by making the connections and uploading the program written below
+
+
+
+
+
+Program
 #include<servo.h>
 
 void setup()
