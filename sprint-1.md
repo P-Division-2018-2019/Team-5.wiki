@@ -1,7 +1,9 @@
 ### Locomotion system
 ![locomo](https://user-images.githubusercontent.com/46952663/57211970-cb51f380-6fff-11e9-8fee-e87911b352e9.PNG)
 
-Circuit
+### Circuit
+![locomotion circuit](https://user-images.githubusercontent.com/46957113/57276362-f8b1a680-70be-11e9-8c39-2f911c43df9a.PNG)
+
 
 
 
