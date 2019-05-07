@@ -30,6 +30,9 @@
 |           |SERVO MOTOR                |            1         | 
 |          | SCREWS AND BOLTS            |       4             |
 |          |  male to male wires    |     6                    |
+  |   3   |    Acrylic sheet|          
+  ||           Servo motors|
+||             Bucket|
 
 
 
