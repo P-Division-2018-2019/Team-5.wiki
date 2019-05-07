@@ -2,9 +2,7 @@
 
  #include<Servo.h>
 
-Servo servo3;
 
-Servo servo4;
 
 int i=0,j=0;
 
@@ -31,11 +29,6 @@ pinMode(CW2, OUTPUT);
 pinMode(CCW2,OUTPUT);
 
 Serial.begin(9600);
-
-  
-servo1.attach(2);
-
-servo2.attach(3);
 }
 
 void loop(){  
