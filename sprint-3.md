@@ -13,7 +13,8 @@ There is no energy been transmitted between digging and locomotion system.The ex
 Initially we tested the working of servo motor by making the connections(Black wire to GND of arduino,red wire to 5V of adruino & white wire to pin of arduino) and uploading the program written below
 
 
-Program
+### Program
+
 #include<servo.h>
 
 void setup()
