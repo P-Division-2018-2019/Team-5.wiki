@@ -1,6 +1,7 @@
 ### Task planning 
 
-![2 CHASI](https://user-images.githubusercontent.com/46952663/57303877-e144de80-70fb-11e9-8e61-ed3937efd693.PNG)
+
+![2ND](https://user-images.githubusercontent.com/46952663/57311180-c88ef580-7108-11e9-944a-31e98ef0507b.PNG)
 
 
 ### Circuit
