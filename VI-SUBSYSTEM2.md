@@ -15,6 +15,7 @@ SPRINT NO   NAME OF THE CONSUMABLE SPECIFICATION AND QUANTITY
      2      ACRYLIC SHEET              
             SERVO MOTOR            1
             SCREWS AND BOLTS       4
+            male to male wires      6
 
 
 else if(data=='f')
