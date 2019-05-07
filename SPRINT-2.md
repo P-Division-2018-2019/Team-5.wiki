@@ -29,6 +29,7 @@ for (pos = 100; pos >= 0; pos=pos-1)
                      
   
   }
+
   }
 
   
@@ -65,10 +66,12 @@ for (pos = 100; pos >= 0; pos=pos-1)
     delay(1);    
                    
   }
+
   }
 
   
   else if(data=='j')
+
 {
   for (pos = 180; pos >= 0; pos=pos-1)  
 
@@ -79,13 +82,17 @@ for (pos = 100; pos >= 0; pos=pos-1)
                        
   
   }
+
   }
+
+
   else if(data=='k')
 
   {
   servo2.detach();
 
 }
+
  } 
 
 
