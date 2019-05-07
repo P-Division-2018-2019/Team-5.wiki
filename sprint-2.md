@@ -1,4 +1,17 @@
-subsystem of task planning
+# subsystem of task planning
+# sprint 2 
+### building phase; to build this system we used chassi made up of acrylic sheet and servo motor (4-kg-cm torque) 
+###  and connecting wires and arduino and bread board .
+
+### fabrication phase; acrylic sheet 17*17 is taken and made holes on it  .Nuts and bolts are used to connect chassi and metallic servo.
+
+## interaction system;
+### there is a special interaction between locomotion and digging and also link movement .there is a data interaction where chassi movement clockwise and anticlockwise controlled by bluetooth model.
+
+## testing phase;
+
+### initially  we tested working of servo motor whether it is 180 or 360 degree servo throught arduino and finally connected it to chassi
+
 
 
 
