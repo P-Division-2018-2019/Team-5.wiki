@@ -1,7 +1,7 @@
 
 ### Digging
 
-![with  bucket](https://user-images.githubusercontent.com/46952663/57212410-436ce900-7001-11e9-903e-2a9e014cf174.PNG)
+![with buket](https://user-images.githubusercontent.com/46952663/57306306-37b41c00-7100-11e9-8eb3-e0455959318c.PNG)
 
 
 ### Circuit
