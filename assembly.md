@@ -26,13 +26,13 @@
 |7      | male to male wires   |          8
 |8     |  single stranded wires| 
 |9   |  multi stranded wires| 
-| 2        |  ACRYLIC SHEET        |                           | 
-|           |SERVO MOTOR                |            1         | 
-|          | SCREWS AND BOLTS            |       4             |
-|          |  male to male wires    |     6                    |
-  |   3   |    Acrylic sheet|          
-  ||           Servo motors|
-||             Bucket|
+| 10       |  ACRYLIC SHEET        |                           | 
+|   11        |SERVO MOTOR                |            1         | 
+|     12     | SCREWS AND BOLTS            |       4             |
+|       13   |  male to male wires    |     6                    |
+  |   14   |    Acrylic sheet|          
+  |15|           Servo motors|
+|16|             Bucket|
 
 
 
