@@ -17,19 +17,19 @@
 
 |Components |  NAME OF THE CONSUMBLE |SPECIFICATION AND QUANTITY|
 |----------|------------------------|--------------------------|
- |    1     |    L-Clamps(MOTOR)     | 4| 
-  |     2 |    Screws and Bolts   |  25mm(10)|
- |3|             Chasis    |           28*17|
- |4           |  Wheels|               8cm|
- |5 |            DC Motor  |            4(30 rpm)|
-   |6     | 2 channel relay     |          2
-   |7      | male to male wires   |          8
-   |8     |  single stranded wires| 
-   |9   |  multi stranded wires|
-   | 10  |  ACRYLIC SHEET  |           | 
-     | 11      |SERVO MOTOR|            1|
-      |  12   | SCREWS AND BOLTS|       4|
-       |   13|  male to male wires |     6|
+|    1     |    L-Clamps(MOTOR)     | 4| 
+|     2 |    Screws and Bolts   |  25mm(10)|
+|3|             Chasis    |           28*17|
+|4           |  Wheels|               8cm|
+|5 |            DC Motor  |            4(30 rpm)|
+|6     | 2 channel relay     |          2
+|7      | male to male wires   |          8
+|8     |  single stranded wires| 
+|9   |  multi stranded wires| 
+| 2        |  ACRYLIC SHEET        |                           | 
+|           |SERVO MOTOR                |            1         | 
+|          | SCREWS AND BOLTS            |       4             |
+|          |  male to male wires    |     6                    |
 
 
 
