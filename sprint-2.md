@@ -71,4 +71,3 @@ for (pos = 100; pos >= 0; pos=pos-1)
   
  }
 
-![](https://user-images.githubusercontent.com/46957113/57322063-4f9b9800-7120-11e9-9814-3ecd759e2933.jpg)
