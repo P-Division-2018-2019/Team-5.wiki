@@ -1,5 +1,5 @@
 # Excavation Bot
-our project consists of locomotion which is operated by  dc motors connected to the shaft of wheels
+Our project consists of locomotion which is operated by  dc motors connected to the shaft of wheels,
 for forward movement,all 4 dc motors rotate in clockwise direction,
 for backward movement,all 4 dc motors rotate in anti-clockwise direction,
 for right movementt,2 dc motors at right rotate in clockwise direction and other 2 do not rotate,
